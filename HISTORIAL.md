@@ -1,22 +1,38 @@
 # Historial
 
-Registro de acciones realizadas.
+Registro cronológico de las acciones realizadas en este repositorio.
 
 ## 2026-11-26
 
-- **Verificación de Git**: Git ya estaba instalado en la PC. Versión: `git version 2.56.1.windows.1`. Ruta: `C:\Program Files\Git\cmd\git.exe`.
-- **Clonación de repositorio**: Se clonó `https://github.com/lozacecilia25-lang/MiCurriculum.git` en `C:\IAGenerativa\Clase06_Ejercicio28`.
-- **Configuración de Git en el repositorio**:
-  - `user.name = lozacecilia25-lang`
-  - `user.email = lozacecilia25@gmail.com`
-- **Solicitud pendiente**: El usuario pidió configurar Git con `MI_NOMBRE` y `MI_CORREO`; faltan los valores reales para aplicar ese cambio.
-- **OCR / Ejercicio 27 (trabajo previo en la sesión)**:
-  - Se instaló/verificó Tesseract OCR `v5.4.0.20240606` y dependencias Python (`pytesseract`, `Pillow`, `openpyxl`).
-  - Se creó `C:\IAGenerativa\clase06_ejercicio27`, se movió y descomprimió `Ejercicio27_Imagenes.zip` desde Descargas.
-  - Se ejecutó OCR sobre las imágenes de facturas y se generó `C:\IAGenerativa\clase06_ejercicio27\facturas_ocr.xlsx` (200 imágenes; 38 leídas bien, 162 marcadas para revisión por campos faltantes/lectura incompleta).
-- **Registro**: Se creó este archivo `HISTORIAL.md` y se actualizó `README.md` para dejar constancia de las acciones.
-- **2026-11-26 21:33** - Se cre� AGENTS.md con instrucciones: 'sub� los cambios' = commit+push, 'baj� los cambios' = pull, 'guard� una versi�n' = solo commit; siempre sobre este repositorio. Se mantiene registro en HISTORIAL.md y README.md.
-- **2026-11-26 21:35** - Se cre� el archivo Word Mis_Datos.docx en el repositorio con campos de datos personales para completar.
-- **2026-11-27 11:51** - Se configur� Git en el repo con nombre 'PATRICIA CECILIA LOZA' y correo 'lozacecilia25@gmail.com'. Se actualiz� Mis_Datos.docx con nombre, apellido y correo.
-- **2026-11-27 12:04** - Se actualiz� Mis_Datos.docx con datos profesionales completos de Patricia Cecilia Loza (contacto, perfil, experiencia, formaci�n y habilidades) en formato profesional.
-- **2026-11-28 07:11** - Se cre� Introduccion_a_Git_y_GitHub.docx con gu�a formal sobre Git/GitHub, comandos, cu�ndo aplicarlos y en qu� programas usarlos.
+- **Verificación de Git**: Git ya estaba instalado. Versión `git version 2.56.1.windows.1`, ruta `C:\Program Files\Git\cmd\git.exe`.
+- **Clonación del repositorio**: `https://github.com/lozacecilia25-lang/MiCurriculum.git` clonado en `C:\IAGenerativa\Clase06_Ejercicio28`.
+- **Configuración inicial de Git en el repo**: `user.name = lozacecilia25-lang`, `user.email = lozacecilia25@gmail.com`.
+- **Creación de archivos**: `HISTORIAL.md`, `AGENTS.md` y `Mis_Datos.docx` (plantilla de datos personales).
+- **Commit**: `05e3520` — "Agregar historial, instrucciones y plantilla de datos". Push a `origin/main`.
+- **Trabajo previo de la sesión (fuera de este repo, Ejercicio 27)**: instalación de Tesseract OCR `v5.4.0.20240606` y dependencias Python (`pytesseract`, `Pillow`, `openpyxl`); descompresión de `Ejercicio27_Imagenes.zip` en `C:\IAGenerativa\clase06_ejercicio27`; OCR de facturas con resultado final de 200 imágenes (199 leídas bien, 1 para revisar) en `facturas_ocr.xlsx`.
+
+## 2026-11-27
+
+- **Identidad Git definitiva**: `user.name = PATRICIA CECILIA LOZA`, `user.email = lozacecilia25@gmail.com`.
+- **`Mis_Datos.docx`**: actualizado con datos profesionales completos (contacto, perfil, experiencia laboral, formación y habilidades).
+- **Commit**: `66b3392` — "Actualizar datos profesionales y registros". Push a `origin/main`.
+
+## 2026-11-28
+
+- **`Introduccion_a_Git_y_GitHub.docx`**: creado con guía formal sobre Git/GitHub, comandos, cuándo aplicarlos y en qué programas usarlos.
+- **Escritorio**: creado el acceso directo `Introduccion_a_Git_y_GitHub.lnk` apuntando al documento del repositorio (sin duplicar el archivo).
+- **`.gitignore`**: agregado para excluir temporales de Word (`~$*`).
+- **Commit**: `bba3ec3` — "Agregar guía de Git y GitHub en Word". Push a `origin/main`.
+
+## 2026-12-01
+
+- **`git status`**: working tree limpio; rama `main` actualizada con `origin/main`.
+- **`README.md`**: reestructurado con contenido, datos de trabajo, comandos acordados, estado actual y resumen de acciones.
+- **`HISTORIAL.md`**: normalizado (corrección de codificación y formato) y puesto al día.
+- **`AGENTS.md`**: se agregó la regla de mantener `README.md` e `HISTORIAL.md` actualizados en cada cambio.
+- **Página de productos regionales de Belén**: se creó `productos-regionales.html` (una sola página, responsive, sin dependencias externas) con portada, catálogo filtrable, sección de Belén y formulario de contacto.
+  - Catálogo: quesos de cabra, quesillos, dulces y conservas, aceitunas, aceite de oliva, miel, vinos de altura, textiles y caja de regalo.
+  - Se agregaron ilustraciones SVG propias en `assets/img/` (hero, quesos, dulces, aceitunas, miel, tejidos).
+  - Se intentó generar imágenes con IA, pero el servicio respondió "Invalid credential"; se reemplazaron por ilustraciones vectoriales locales.
+  - Verificación: página servida en local, carga sin errores de consola, filtros y menú móvil funcionando, codificación UTF-8 correcta.
+  - Se actualizaron `README.md` y `HISTORIAL.md` con el detalle.

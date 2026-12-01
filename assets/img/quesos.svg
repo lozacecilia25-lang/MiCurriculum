@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-label="Quesos de cabra artesanales sobre tabla de madera">
+  <defs>
+    <linearGradient id="fondo" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f7ecd9"/>
+      <stop offset="1" stop-color="#e3cfb2"/>
+    </linearGradient>
+    <linearGradient id="tabla" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8a5a3a"/>
+      <stop offset="1" stop-color="#5a3822"/>
+    </linearGradient>
+    <linearGradient id="q1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff8e4"/>
+      <stop offset="1" stop-color="#eed7a6"/>
+    </linearGradient>
+    <linearGradient id="q2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fbeccc"/>
+      <stop offset="1" stop-color="#ddbd84"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="900" fill="url(#fondo)"/>
+  <circle cx="960" cy="160" r="230" fill="#fff6e2" opacity="0.75"/>
+
+  <rect x="70" y="560" width="1060" height="270" rx="22" fill="url(#tabla)"/>
+  <rect x="70" y="560" width="1060" height="18" rx="9" fill="#a97450" opacity="0.7"/>
+  <ellipse cx="600" cy="800" rx="500" ry="48" fill="#3a2214" opacity="0.28"/>
+
+  <!-- queso grande -->
+  <g>
+    <ellipse cx="430" cy="600" rx="230" ry="46" fill="#2d1a0f" opacity="0.22"/>
+    <path d="M230 470 q200 -78 400 0 v104 q-200 74 -400 0 z" fill="url(#q2)"/>
+    <ellipse cx="430" cy="470" rx="200" ry="78" fill="url(#q1)"/>
+    <ellipse cx="430" cy="466" rx="148" ry="55" fill="#f5e3b9"/>
+    <circle cx="372" cy="458" r="13" fill="#d9b87c" opacity="0.85"/>
+    <circle cx="452" cy="482" r="10" fill="#d9b87c" opacity="0.85"/>
+    <circle cx="498" cy="444" r="9" fill="#d9b87c" opacity="0.75"/>
+    <circle cx="404" cy="500" r="7" fill="#d9b87c" opacity="0.7"/>
+  </g>
+
+  <!-- cuña -->
+  <g>
+    <ellipse cx="760" cy="672" rx="120" ry="26" fill="#2d1a0f" opacity="0.24"/>
+    <path d="M672 596 L848 556 L866 650 L700 690 Z" fill="#fbeccc"/>
+    <path d="M672 596 L848 556 L838 586 L676 626 Z" fill="#fff8e6"/>
+    <path d="M700 690 L866 650 L838 586 L676 626 Z" fill="#e6c992"/>
+  </g>
+
+  <!-- quesillo envuelto -->
+  <g>
+    <ellipse cx="960" cy="700" rx="150" ry="30" fill="#2d1a0f" opacity="0.22"/>
+    <path d="M850 640 q110 -52 220 0 l-14 78 q-96 40 -192 0 z" fill="#fbf1de"/>
+    <path d="M856 622 q104 -46 208 0 q-104 40 -208 0 z" fill="#e8dcc6"/>
+    <path d="M884 632 q76 26 152 0" stroke="#cbb79c" stroke-width="5" fill="none" opacity="0.8"/>
+  </g>
+
+  <!-- hierbas -->
+  <g stroke="#6b7a4f" stroke-width="7" fill="none" stroke-linecap="round" opacity="0.85">
+    <path d="M180 660 q40 -80 90 -110"/>
+    <path d="M200 646 q-10 -70 20 -104"/>
+    <path d="M214 690 q60 -50 118 -54"/>
+  </g>
+  <circle cx="278" cy="546" r="9" fill="#7e8f4e"/>
+  <circle cx="228" cy="540" r="8" fill="#8fa05a"/>
+  <circle cx="334" cy="634" r="8" fill="#7e8f4e"/>
+</svg>

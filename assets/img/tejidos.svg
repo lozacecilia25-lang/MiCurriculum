@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-label="Ponchos y tejidos andinos en tonos tierra">
+  <defs>
+    <linearGradient id="fondo5" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f4e9d6"/>
+      <stop offset="1" stop-color="#dcc6a6"/>
+    </linearGradient>
+    <linearGradient id="madera5" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7d5133"/>
+      <stop offset="1" stop-color="#4d2f1c"/>
+    </linearGradient>
+    <linearGradient id="tela1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#bf6144"/>
+      <stop offset="1" stop-color="#8a3a26"/>
+    </linearGradient>
+    <linearGradient id="tela2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#c98a55"/>
+      <stop offset="1" stop-color="#9c6233"/>
+    </linearGradient>
+    <linearGradient id="tela3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7c8a58"/>
+      <stop offset="1" stop-color="#55633a"/>
+    </linearGradient>
+    <linearGradient id="tela4" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#6d5d7a"/>
+      <stop offset="1" stop-color="#463a51"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="900" fill="url(#fondo5)"/>
+  <circle cx="960" cy="180" r="210" fill="#fdf6e9" opacity="0.7"/>
+
+  <rect x="60" y="640" width="1080" height="190" rx="20" fill="url(#madera5)"/>
+  <rect x="60" y="640" width="1080" height="16" rx="8" fill="#a06d47" opacity="0.7"/>
+  <ellipse cx="600" cy="812" rx="470" ry="36" fill="#2e1a0e" opacity="0.28"/>
+
+  <!-- manta base -->
+  <g>
+    <ellipse cx="600" cy="720" rx="330" ry="40" fill="#2e1a0e" opacity="0.2"/>
+    <path d="M300 600 q300 -50 600 0 v86 q-300 46 -600 0z" fill="url(#tela2)"/>
+    <g stroke="#f2e0c4" stroke-width="4" opacity="0.65">
+      <path d="M300 606 q300 -46 600 0"/>
+      <path d="M300 676 q300 46 600 0"/>
+    </g>
+    <g fill="none" stroke="#7d3826" stroke-width="6" opacity="0.6">
+      <path d="M340 628 l24 -16 24 16 -24 16z"/>
+      <path d="M412 622 l24 -16 24 16 -24 16z"/>
+      <path d="M484 618 l24 -16 24 16 -24 16z"/>
+      <path d="M556 616 l24 -16 24 16 -24 16z"/>
+      <path d="M628 616 l24 -16 24 16 -24 16z"/>
+      <path d="M700 618 l24 -16 24 16 -24 16z"/>
+      <path d="M772 622 l24 -16 24 16 -24 16z"/>
+      <path d="M844 628 l24 -16 24 16 -24 16z"/>
+    </g>
+  </g>
+
+  <!-- manta roja plegada -->
+  <g>
+    <ellipse cx="360" cy="640" rx="190" ry="30" fill="#2e1a0e" opacity="0.2"/>
+    <path d="M190 500 q170 -44 340 0 v96 q-170 40 -340 0z" fill="url(#tela1)"/>
+    <path d="M190 500 q170 -44 340 0 l-14 26 q-156 -36 -312 0z" fill="#d3775b" opacity="0.8"/>
+    <g stroke="#f2e0c4" stroke-width="4" opacity="0.7">
+      <path d="M196 540 q164 -38 328 0"/>
+      <path d="M196 570 q164 38 328 0"/>
+    </g>
+    <g fill="none" stroke="#5e2315" stroke-width="5" opacity="0.55">
+      <path d="M240 556 l18 -12 18 12 -18 12z"/>
+      <path d="M300 550 l18 -12 18 12 -18 12z"/>
+      <path d="M360 548 l18 -12 18 12 -18 12z"/>
+      <path d="M420 550 l18 -12 18 12 -18 12z"/>
+      <path d="M480 556 l18 -12 18 12 -18 12z"/>
+    </g>
+  </g>
+
+  <!-- manta verde -->
+  <g>
+    <ellipse cx="840" cy="642" rx="170" ry="28" fill="#2e1a0e" opacity="0.2"/>
+    <path d="M700 512 q140 -36 280 0 v84 q-140 34 -280 0z" fill="url(#tela3)"/>
+    <path d="M700 512 q140 -36 280 0 l-12 24 q-128 -30 -256 0z" fill="#93a26c" opacity="0.75"/>
+    <g stroke="#e9e2c4" stroke-width="4" opacity="0.6">
+      <path d="M706 548 q134 -30 268 0"/>
+      <path d="M706 578 q134 30 268 0"/>
+    </g>
+  </g>
+
+  <!-- bolso -->
+  <g>
+    <ellipse cx="1050" cy="720" rx="80" ry="20" fill="#2e1a0e" opacity="0.22"/>
+    <path d="M1000 600 h100 l14 110 h-128z" fill="url(#tela4)"/>
+    <path d="M1018 600 q32 -44 64 0" stroke="#463a51" stroke-width="10" fill="none"/>
+    <g stroke="#e6d6b5" stroke-width="4" opacity="0.65">
+      <path d="M1010 640 h96 M1014 668 h88 M1018 694 h80"/>
+    </g>
+  </g>
+
+  <!-- ovillos -->
+  <g>
+    <circle cx="150" cy="700" r="40" fill="#c9a06a"/>
+    <path d="M120 690 q30 -18 58 4 M118 710 q32 18 62 -2" stroke="#a97f47" stroke-width="4" fill="none"/>
+    <circle cx="228" cy="716" r="30" fill="#8a6a86"/>
+    <path d="M206 708 q24 -14 44 4" stroke="#6d5070" stroke-width="4" fill="none"/>
+  </g>
+</svg>

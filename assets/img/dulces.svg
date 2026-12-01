@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-label="Dulces y conservas artesanales en frascos de vidrio">
+  <defs>
+    <linearGradient id="fondo2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f8eee0"/>
+      <stop offset="1" stop-color="#e6d0b6"/>
+    </linearGradient>
+    <linearGradient id="madera2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7d5133"/>
+      <stop offset="1" stop-color="#4d2f1c"/>
+    </linearGradient>
+    <linearGradient id="rojo" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#b5432c"/>
+      <stop offset="1" stop-color="#7c2517"/>
+    </linearGradient>
+    <linearGradient id="ambar" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#d98a2b"/>
+      <stop offset="1" stop-color="#8f4f14"/>
+    </linearGradient>
+    <linearGradient id="ciruela" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7a3a52"/>
+      <stop offset="1" stop-color="#49203a"/>
+    </linearGradient>
+    <linearGradient id="brillo" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity="0.6"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0.04"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="900" fill="url(#fondo2)"/>
+  <circle cx="240" cy="180" r="200" fill="#fff8ec" opacity="0.7"/>
+
+  <rect x="60" y="600" width="1080" height="230" rx="20" fill="url(#madera2)"/>
+  <rect x="60" y="600" width="1080" height="16" rx="8" fill="#a06d47" opacity="0.7"/>
+  <ellipse cx="600" cy="812" rx="480" ry="40" fill="#2e1a0e" opacity="0.28"/>
+
+  <!-- frasco rojo -->
+  <g>
+    <ellipse cx="380" cy="640" rx="150" ry="30" fill="#2e1a0e" opacity="0.22"/>
+    <rect x="290" y="410" width="180" height="230" rx="34" fill="url(#rojo)"/>
+    <rect x="290" y="410" width="180" height="92" rx="34" fill="#c4553a" opacity="0.55"/>
+    <rect x="308" y="386" width="144" height="34" rx="12" fill="#e6c9a1"/>
+    <rect x="308" y="470" width="34" height="140" rx="17" fill="url(#brillo)"/>
+    <ellipse cx="380" cy="412" rx="88" ry="20" fill="#d9694f" opacity="0.5"/>
+    <circle cx="352" cy="530" r="26" fill="#e07a5f" opacity="0.45"/>
+    <circle cx="414" cy="570" r="20" fill="#e07a5f" opacity="0.35"/>
+  </g>
+
+  <!-- frasco ámbar -->
+  <g>
+    <ellipse cx="610" cy="656" rx="130" ry="26" fill="#2e1a0e" opacity="0.22"/>
+    <rect x="530" y="462" width="160" height="190" rx="30" fill="url(#ambar)"/>
+    <rect x="530" y="462" width="160" height="76" rx="30" fill="#e0a552" opacity="0.5"/>
+    <rect x="546" y="440" width="128" height="30" rx="11" fill="#e6c9a1"/>
+    <rect x="546" y="516" width="30" height="112" rx="15" fill="url(#brillo)"/>
+    <ellipse cx="610" cy="464" rx="78" ry="17" fill="#f1b862" opacity="0.5"/>
+  </g>
+
+  <!-- frasco ciruela -->
+  <g>
+    <ellipse cx="842" cy="640" rx="140" ry="28" fill="#2e1a0e" opacity="0.22"/>
+    <rect x="762" y="426" width="160" height="212" rx="32" fill="url(#ciruela)"/>
+    <rect x="762" y="426" width="160" height="84" rx="32" fill="#94506a" opacity="0.5"/>
+    <rect x="778" y="402" width="128" height="32" rx="11" fill="#e6c9a1"/>
+    <rect x="778" y="486" width="30" height="128" rx="15" fill="url(#brillo)"/>
+    <ellipse cx="842" cy="428" rx="78" ry="18" fill="#a96380" opacity="0.45"/>
+  </g>
+
+  <!-- higos -->
+  <g>
+    <ellipse cx="1030" cy="672" rx="90" ry="20" fill="#2e1a0e" opacity="0.22"/>
+    <path d="M986 620 q44 -40 88 0 q-8 52 -44 56 q-36 -4 -44 -56z" fill="#6d4152"/>
+    <path d="M1010 574 q20 18 40 46" stroke="#4b2b38" stroke-width="8" fill="none"/>
+    <ellipse cx="1030" cy="614" rx="20" ry="12" fill="#8a5568" opacity="0.65"/>
+  </g>
+
+  <!-- membrillo -->
+  <g>
+    <ellipse cx="150" cy="676" rx="80" ry="18" fill="#2e1a0e" opacity="0.22"/>
+    <ellipse cx="150" cy="640" rx="56" ry="46" fill="#e0c07a"/>
+    <ellipse cx="136" cy="626" rx="20" ry="14" fill="#efd9a2" opacity="0.7"/>
+    <path d="M150 596 q6 -22 22 -30" stroke="#6b5327" stroke-width="7" fill="none" stroke-linecap="round"/>
+  </g>
+</svg>

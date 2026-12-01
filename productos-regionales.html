@@ -1,0 +1,667 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Sabores de Belén · Productos regionales de Belén, Catamarca</title>
+<meta name="description" content="Productos regionales de Belén, Catamarca: quesos de cabra, dulces artesanales, aceitunas, aceite de oliva, miel, vinos de altura y tejidos andinos." />
+<style>
+  :root{
+    --tierra:#a64b2a;
+    --tierra-oscura:#7d361d;
+    --oliva:#6b7a4f;
+    --arena:#f6efe4;
+    --arena-2:#efe3d1;
+    --crema:#fffaf3;
+    --carbon:#33241c;
+    --texto:#4a3b32;
+    --dorado:#c99a3f;
+    --sombra:0 18px 40px -18px rgba(51,36,28,.45);
+    --radio:18px;
+    --serif:Georgia,"Times New Roman",serif;
+    --sans:"Segoe UI",system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    font-family:var(--sans);
+    color:var(--texto);
+    background:var(--crema);
+    line-height:1.65;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;display:block}
+  a{color:inherit}
+  .contenedor{width:min(1160px,92vw);margin-inline:auto}
+
+  /* ---------- NAV ---------- */
+  .nav{
+    position:sticky;top:0;z-index:50;
+    background:rgba(255,250,243,.86);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid rgba(51,36,28,.08);
+  }
+  .nav__inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.85rem 0}
+  .marca{display:flex;align-items:center;gap:.6rem;text-decoration:none}
+  .marca__sello{
+    width:42px;height:42px;border-radius:50%;
+    display:grid;place-items:center;
+    background:radial-gradient(circle at 30% 25%,#d9a85a,#a64b2a 70%);
+    color:#fff;font-family:var(--serif);font-size:1.15rem;font-weight:700;
+    box-shadow:inset 0 0 0 2px rgba(255,255,255,.35);
+    flex:none;
+  }
+  .marca__texto{display:flex;flex-direction:column;line-height:1.15}
+  .marca__texto strong{font-family:var(--serif);font-size:1.08rem;color:var(--carbon);letter-spacing:.2px}
+  .marca__texto span{font-size:.72rem;text-transform:uppercase;letter-spacing:.16em;color:var(--oliva)}
+  .nav__links{display:flex;align-items:center;gap:.35rem;list-style:none;margin:0;padding:0}
+  .nav__links a{
+    text-decoration:none;font-size:.92rem;font-weight:600;
+    padding:.55rem .8rem;border-radius:999px;color:var(--texto);
+    transition:background .2s,color .2s;
+  }
+  .nav__links a:hover,.nav__links a:focus-visible{background:var(--arena-2);color:var(--tierra-oscura)}
+  .nav__cta{background:var(--tierra);color:#fff !important}
+  .nav__cta:hover,.nav__cta:focus-visible{background:var(--tierra-oscura) !important}
+  .nav__toggle{
+    display:none;border:1px solid rgba(51,36,28,.18);background:transparent;
+    border-radius:12px;padding:.5rem .7rem;font-size:1.15rem;cursor:pointer;color:var(--carbon);
+  }
+
+  /* ---------- HERO ---------- */
+  .hero{position:relative;isolation:isolate;overflow:hidden;color:#fff}
+  .hero__img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+  .hero::after{
+    content:"";position:absolute;inset:0;z-index:-1;
+    background:linear-gradient(100deg,rgba(35,22,15,.88) 0%,rgba(35,22,15,.62) 45%,rgba(35,22,15,.25) 100%);
+  }
+  .hero__inner{padding:clamp(4.5rem,11vw,8rem) 0 clamp(3.5rem,8vw,6rem);max-width:640px}
+  .etiqueta{
+    display:inline-flex;align-items:center;gap:.5rem;
+    font-size:.74rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;
+    color:#f7e3c4;border:1px solid rgba(247,227,196,.45);
+    padding:.4rem .8rem;border-radius:999px;margin-bottom:1.2rem;
+  }
+  .hero h1{
+    font-family:var(--serif);font-weight:700;line-height:1.06;
+    font-size:clamp(2.4rem,6vw,4.2rem);margin:0 0 1rem;letter-spacing:-.01em;
+  }
+  .hero h1 em{color:var(--dorado);font-style:italic}
+  .hero p{font-size:clamp(1rem,1.6vw,1.15rem);color:#efe2d4;max-width:54ch;margin:0 0 2rem}
+  .acciones{display:flex;flex-wrap:wrap;gap:.8rem}
+  .btn{
+    display:inline-flex;align-items:center;gap:.55rem;
+    padding:.9rem 1.5rem;border-radius:999px;text-decoration:none;
+    font-weight:700;font-size:.95rem;border:1px solid transparent;
+    transition:transform .18s,background .18s,color .18s,box-shadow .18s;
+  }
+  .btn:hover{transform:translateY(-2px)}
+  .btn--primario{background:var(--dorado);color:#2c1d12;box-shadow:0 12px 26px -14px rgba(201,154,63,.9)}
+  .btn--primario:hover{background:#dcae55}
+  .btn--fantasma{border-color:rgba(255,255,255,.5);color:#fff}
+  .btn--fantasma:hover{background:rgba(255,255,255,.12)}
+
+  /* ---------- FRANJA ---------- */
+  .franja{background:var(--carbon);color:#e9dccd}
+  .franja__grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;padding:1.4rem 0}
+  .franja__item{display:flex;align-items:center;gap:.6rem;font-size:.86rem;font-weight:600}
+  .franja__item svg{flex:none;color:var(--dorado)}
+
+  /* ---------- SECCIONES ---------- */
+  section{padding:clamp(3.2rem,7vw,5.5rem) 0}
+  .seccion__cabecera{max-width:660px;margin-bottom:2.4rem}
+  .kicker{font-size:.75rem;font-weight:800;letter-spacing:.2em;text-transform:uppercase;color:var(--oliva);margin:0 0 .6rem}
+  h2{font-family:var(--serif);font-size:clamp(1.8rem,3.6vw,2.6rem);line-height:1.15;color:var(--carbon);margin:0 0 .7rem}
+  .seccion__cabecera p{margin:0;font-size:1.02rem}
+
+  /* ---------- FILTROS ---------- */
+  .filtros{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:2rem}
+  .filtro{
+    border:1px solid rgba(51,36,28,.18);background:transparent;color:var(--texto);
+    padding:.5rem 1rem;border-radius:999px;font:inherit;font-size:.86rem;font-weight:600;cursor:pointer;
+    transition:background .18s,color .18s,border-color .18s;
+  }
+  .filtro:hover{background:var(--arena-2)}
+  .filtro[aria-pressed="true"]{background:var(--tierra);border-color:var(--tierra);color:#fff}
+
+  /* ---------- CARDS ---------- */
+  .grilla{display:grid;grid-template-columns:repeat(auto-fill,minmax(268px,1fr));gap:1.4rem}
+  .card{
+    background:#fff;border-radius:var(--radio);overflow:hidden;
+    border:1px solid rgba(51,36,28,.09);
+    box-shadow:var(--sombra);
+    display:flex;flex-direction:column;
+    transition:transform .22s ease,box-shadow .22s ease;
+  }
+  .card:hover{transform:translateY(-4px);box-shadow:0 26px 50px -22px rgba(51,36,28,.5)}
+  .card__media{aspect-ratio:4/3;overflow:hidden;background:var(--arena-2)}
+  .card__media img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+  .card:hover .card__media img{transform:scale(1.05)}
+  .card__cuerpo{padding:1.15rem 1.25rem 1.35rem;display:flex;flex-direction:column;gap:.45rem;flex:1}
+  .card__tag{font-size:.68rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--tierra)}
+  .card h3{font-family:var(--serif);font-size:1.22rem;margin:0;color:var(--carbon)}
+  .card p{margin:0;font-size:.92rem;color:#5d4c41}
+  .card__pie{margin-top:auto;padding-top:.8rem;display:flex;align-items:center;justify-content:space-between;gap:.6rem;border-top:1px dashed rgba(51,36,28,.14)}
+  .card__precio{font-weight:800;color:var(--tierra-oscura);font-size:.92rem}
+  .card__link{font-size:.85rem;font-weight:700;color:var(--oliva);text-decoration:none;display:inline-flex;gap:.3rem;align-items:center}
+  .card__link:hover{text-decoration:underline}
+  .card[hidden]{display:none}
+
+  /* ---------- BEL�?N ---------- */
+  .belen{background:var(--arena)}
+  .belen__grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(2rem,5vw,4rem);align-items:center}
+  .belen__foto{position:relative;border-radius:24px;overflow:hidden;box-shadow:var(--sombra)}
+  .belen__foto img{width:100%;height:100%;object-fit:cover;aspect-ratio:5/4}
+  .belen__sello{
+    position:absolute;bottom:14px;left:14px;background:rgba(255,250,243,.94);
+    border-radius:14px;padding:.6rem .9rem;font-size:.78rem;font-weight:700;color:var(--carbon);
+    box-shadow:0 10px 24px -12px rgba(0,0,0,.5);
+  }
+  .lista-check{list-style:none;padding:0;margin:1.4rem 0 0;display:grid;gap:.7rem}
+  .lista-check li{display:flex;gap:.6rem;font-size:.95rem}
+  .lista-check svg{flex:none;color:var(--oliva);margin-top:.25rem}
+  .cita{
+    margin:2rem 0 0;padding:1.1rem 1.3rem;border-left:4px solid var(--dorado);
+    background:rgba(255,255,255,.65);border-radius:0 14px 14px 0;
+    font-family:var(--serif);font-style:italic;color:var(--carbon);
+  }
+  .cita footer{font-family:var(--sans);font-style:normal;font-size:.78rem;color:var(--oliva);margin-top:.4rem;font-weight:700}
+
+  /* ---------- CONTACTO ---------- */
+  .contacto{background:linear-gradient(180deg,var(--crema),var(--arena))}
+  .contacto__grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,5vw,3.5rem);align-items:start}
+  .form{background:#fff;border-radius:var(--radio);padding:1.6rem;box-shadow:var(--sombra);border:1px solid rgba(51,36,28,.08)}
+  .campo{display:flex;flex-direction:column;gap:.35rem;margin-bottom:.95rem}
+  .campo label{font-size:.82rem;font-weight:700;color:var(--carbon)}
+  .campo input,.campo textarea,.campo select{
+    font:inherit;font-size:.94rem;padding:.75rem .85rem;border-radius:12px;
+    border:1px solid rgba(51,36,28,.2);background:#fffdf9;color:var(--texto);
+  }
+  .campo input:focus,.campo textarea:focus,.campo select:focus{
+    outline:2px solid rgba(166,75,42,.35);border-color:var(--tierra);
+  }
+  .campo textarea{min-height:120px;resize:vertical}
+  .form__nota{font-size:.78rem;color:#7a685c;margin:.6rem 0 0}
+  .datos{display:grid;gap:1rem}
+  .dato{display:flex;gap:.9rem;align-items:flex-start}
+  .dato__icono{width:44px;height:44px;border-radius:12px;background:var(--arena-2);display:grid;place-items:center;color:var(--tierra);flex:none}
+  .dato h4{margin:0;font-size:.95rem;color:var(--carbon)}
+  .dato p{margin:.1rem 0 0;font-size:.9rem}
+
+  /* ---------- FOOTER ---------- */
+  footer.pie{background:var(--carbon);color:#cbb9a9;padding:2.2rem 0;font-size:.86rem}
+  .pie__grid{display:flex;flex-wrap:wrap;gap:1rem;justify-content:space-between;align-items:center}
+  .pie a{color:#e9dccd;text-decoration:none}
+  .pie a:hover{text-decoration:underline}
+
+  /* ---------- RESPONSIVE ---------- */
+  @media (max-width:860px){
+    .nav__toggle{display:block}
+    .nav__links{
+      position:absolute;top:100%;left:0;right:0;
+      background:var(--crema);border-bottom:1px solid rgba(51,36,28,.1);
+      flex-direction:column;align-items:stretch;gap:.2rem;padding:.8rem;
+      display:none;
+    }
+    .nav__links.abierto{display:flex}
+    .nav__links a{padding:.75rem .9rem}
+    .franja__grid{grid-template-columns:1fr 1fr;gap:.8rem}
+    .belen__grid,.contacto__grid{grid-template-columns:1fr}
+  }
+  @media (max-width:520px){
+    .franja__grid{grid-template-columns:1fr}
+  }
+  @media (prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto}
+    *{transition:none !important;animation:none !important}
+  }
+</style>
+</head>
+<body>
+
+<!-- ================= NAV ================= -->
+<header class="nav">
+  <div class="contenedor nav__inner">
+    <a class="marca" href="#inicio" aria-label="Sabores de Belén, ir al inicio">
+      <span class="marca__sello" aria-hidden="true">B</span>
+      <span class="marca__texto">
+        <strong>Sabores de Belén</strong>
+        <span>Productos regionales</span>
+      </span>
+    </a>
+
+    <button class="nav__toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks" aria-label="Abrir menú">�~�</button>
+
+    <ul class="nav__links" id="navLinks">
+      <li><a href="#productos">Productos</a></li>
+      <li><a href="#belen">Belén</a></li>
+      <li><a href="#contacto">Contacto</a></li>
+      <li><a class="nav__cta" href="#contacto">Hacer un pedido</a></li>
+    </ul>
+  </div>
+</header>
+
+<!-- ================= HERO ================= -->
+<section class="hero" id="inicio" aria-labelledby="tituloHero">
+  <img class="hero__img" src="assets/img/hero.svg" alt="Mesa con quesos de cabra, dulces, aceitunas, miel y tejidos regionales de Belén" />
+  <div class="contenedor">
+    <div class="hero__inner">
+      <span class="etiqueta">Belén · Catamarca · Argentina</span>
+      <h1 id="tituloHero">Sabores del valle,<br><em>hechos a mano</em></h1>
+      <p>
+        Quesos de cabra, dulces artesanales, aceitunas, aceite de oliva, miel de altura
+        y tejidos andinos. Productos de pequeños productores de Belén, directo a tu mesa.
+      </p>
+      <div class="acciones">
+        <a class="btn btn--primario" href="#productos">Ver productos</a>
+        <a class="btn btn--fantasma" href="#belen">Conocer Belén</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FRANJA ================= -->
+<div class="franja">
+  <div class="contenedor franja__grid">
+    <div class="franja__item">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6l7-3z"/><path d="M9 12l2 2 4-4"/></svg>
+      <span>Productores locales</span>
+    </div>
+    <div class="franja__item">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 21s-7-4.4-7-10a4 4 0 017-2.6A4 4 0 0119 11c0 5.6-7 10-7 10z"/></svg>
+      <span>Elaboración artesanal</span>
+    </div>
+    <div class="franja__item">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 17l6-6 4 4 8-8"/><path d="M21 7v6h-6"/></svg>
+      <span>Sabores de altura</span>
+    </div>
+    <div class="franja__item">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 012-2h4a2 2 0 012 2v2"/><path d="M3 12h18"/></svg>
+      <span>Pedidos y envíos</span>
+    </div>
+  </div>
+</div>
+
+<!-- ================= PRODUCTOS ================= -->
+<section id="productos" aria-labelledby="tituloProductos">
+  <div class="contenedor">
+    <div class="seccion__cabecera">
+      <p class="kicker">Nuestra selección</p>
+      <h2 id="tituloProductos">Productos regionales</h2>
+      <p>Una selección de sabores y artesanías del valle de Belén. Cada producto refleja el trabajo de familias productoras de la zona.</p>
+    </div>
+
+    <div class="filtros" role="group" aria-label="Filtrar productos por categoría">
+      <button class="filtro" data-filtro="todos" aria-pressed="true">Todos</button>
+      <button class="filtro" data-filtro="quesos" aria-pressed="false">Quesos</button>
+      <button class="filtro" data-filtro="dulces" aria-pressed="false">Dulces</button>
+      <button class="filtro" data-filtro="aceitunas" aria-pressed="false">Aceitunas</button>
+      <button class="filtro" data-filtro="miel" aria-pressed="false">Miel</button>
+      <button class="filtro" data-filtro="textiles" aria-pressed="false">Textiles</button>
+      <button class="filtro" data-filtro="vinos" aria-pressed="false">Vinos</button>
+    </div>
+
+    <div class="grilla" id="grillaProductos">
+
+      <article class="card" data-categoria="quesos">
+        <div class="card__media">
+          <img src="assets/img/quesos.svg" alt="Quesos de cabra artesanales de Belén" loading="lazy" />
+        </div>
+        <div class="card__cuerpo">
+          <span class="card__tag">Quesos</span>
+          <h3>Queso de cabra</h3>
+          <p>Quesos frescos y madurados de cabra, elaborados en pequeño volumen con leche del valle.</p>
+          <div class="card__pie">
+            <span class="card__precio">Consultar precio</span>
+            <a class="card__link" href="#contacto">Pedir �?'</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-categoria="quesos">
+        <div class="card__media">
+          <img src="assets/img/quesos.svg" alt="Quesillo fresco y queso de cabra envuelto en lienzo" loading="lazy" />
+        </div>
+        <div class="card__cuerpo">
+          <span class="card__tag">Quesos</span>
+          <h3>Quesillo y ricota</h3>
+          <p>Frescos del día, ideales para desayunos, tartas y recetas saladas. Producción local.</p>
+          <div class="card__pie">
+            <span class="card__precio">Consultar precio</span>
+            <a class="card__link" href="#contacto">Pedir �?'</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-categoria="dulces">
+        <div class="card__media">
+          <img src="assets/img/dulces.svg" alt="Dulces y conservas artesanales en frascos de vidrio" loading="lazy" />
+        </div>
+        <div class="card__cuerpo">
+          <span class="card__tag">Dulces</span>
+          <h3>Dulce de higo y membrillo</h3>
+          <p>Conservas caseras con frutas de la zona, cocinadas lentamente en pequeñas partidas.</p>
+          <div class="card__pie">
+            <span class="card__precio">Consultar precio</span>
+            <a class="card__link" href="#contacto">Pedir �?'</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-categoria="dulces">
+        <div class="card__media">
+          <img src="assets/img/dulces.svg" alt="Mermeladas regionales de frutas del valle" loading="lazy" />
+        </div>
+        <div class="card__cuerpo">
+          <span class="card__tag">Dulces</span>
+          <h3>Mermeladas del valle</h3>
+          <p>Sabores de la región: higo, membrillo, tuna y zapallo. Sin conservantes agregados.</p>
+          <div class="card__pie">
+            <span class="card__precio">Consultar precio</span>
+            <a class="card__link" href="#contacto">Pedir �?'</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-categoria="aceitunas">
+        <div class="card__media">
+          <img src="assets/img/aceitunas.svg" alt="Aceitunas verdes en cuenco de cerámica y aceite de oliva" loading="lazy" />
+        </div>
+        <div class="card__cuerpo">
+          <span class="card__tag">Aceitunas</span>
+          <h3>Aceitunas en salmuera</h3>
+          <p>Aceitunas verdes y negras de producción local, curadas de forma tradicional.</p>
+          <div class="card__pie">
+            <span class="card__precio">Consultar precio</span>
+            <a class="card__link" href="#contacto">Pedir �?'</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-categoria="aceitunas">
+        <div class="card__media">
+          <img src="assets/img/aceitunas.svg" alt="Botella de aceite de oliva extra virgen regional" loading="lazy" />
+        </div>
+        <div class="card__cuerpo">
+          <span class="card__tag">Aceitunas</span>
+          <h3>Aceite de oliva</h3>
+          <p>Extra virgen, prensado en frío. Aromas intensos del olivar catamarqueño.</p>
+          <div class="card__pie">
+            <span class="card__precio">Consultar precio</span>
+            <a class="card__link" href="#contacto">Pedir �?'</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-categoria="miel">
+        <div class="card__media">
+          <img src="assets/img/miel.svg" alt="Miel pura en frasco de vidrio con panal y flores" loading="lazy" />
+        </div>
+        <div class="card__cuerpo">
+          <span class="card__tag">Miel</span>
+          <h3>Miel de la zona</h3>
+          <p>Miel cruda de apiarios del valle, con el aroma de la flora nativa de altura.</p>
+          <div class="card__pie">
+            <span class="card__precio">Consultar precio</span>
+            <a class="card__link" href="#contacto">Pedir �?'</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-categoria="miel">
+        <div class="card__media">
+          <img src="assets/img/miel.svg" alt="Frasco de miel artesanal con cuchara de madera" loading="lazy" />
+        </div>
+        <div class="card__cuerpo">
+          <span class="card__tag">Miel</span>
+          <h3>Miel con nuez</h3>
+          <p>Miel de altura combinada con nueces peladas. Ideal para quesos y postres.</p>
+          <div class="card__pie">
+            <span class="card__precio">Consultar precio</span>
+            <a class="card__link" href="#contacto">Pedir �?'</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-categoria="textiles">
+        <div class="card__media">
+          <img src="assets/img/tejidos.svg" alt="Ponchos y tejidos andinos de lana en tonos tierra" loading="lazy" />
+        </div>
+        <div class="card__cuerpo">
+          <span class="card__tag">Textiles</span>
+          <h3>Ponchos y mantas</h3>
+          <p>Tejidos en telar con lana de oveja y llama, en tonos naturales y tintes de la zona.</p>
+          <div class="card__pie">
+            <span class="card__precio">Consultar precio</span>
+            <a class="card__link" href="#contacto">Pedir �?'</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-categoria="textiles">
+        <div class="card__media">
+          <img src="assets/img/tejidos.svg" alt="Bolsos y artesanías textiles regionales" loading="lazy" />
+        </div>
+        <div class="card__cuerpo">
+          <span class="card__tag">Textiles</span>
+          <h3>Bolsos y artesanías</h3>
+          <p>Piezas únicas hechas a mano por artesanas de Belén y alrededores.</p>
+          <div class="card__pie">
+            <span class="card__precio">Consultar precio</span>
+            <a class="card__link" href="#contacto">Pedir �?'</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-categoria="vinos">
+        <div class="card__media">
+          <img src="assets/img/hero.svg" alt="Vinos de altura y productos regionales sobre mesa de madera" loading="lazy" />
+        </div>
+        <div class="card__cuerpo">
+          <span class="card__tag">Vinos</span>
+          <h3>Vinos de altura</h3>
+          <p>Vinos artesanales de viñedos de altura, con identidad del suelo catamarqueño.</p>
+          <div class="card__pie">
+            <span class="card__precio">Consultar precio</span>
+            <a class="card__link" href="#contacto">Pedir �?'</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-categoria="dulces">
+        <div class="card__media">
+          <img src="assets/img/dulces.svg" alt="Frascos de conservas regionales listos para regalo" loading="lazy" />
+        </div>
+        <div class="card__cuerpo">
+          <span class="card__tag">Dulces</span>
+          <h3>Caja de regalo regional</h3>
+          <p>Selección de dulces, miel y quesos para regalar. Armamos la caja a tu gusto.</p>
+          <div class="card__pie">
+            <span class="card__precio">Consultar precio</span>
+            <a class="card__link" href="#contacto">Pedir �?'</a>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ================= BEL�?N ================= -->
+<section class="belen" id="belen" aria-labelledby="tituloBelen">
+  <div class="contenedor belen__grid">
+    <div>
+      <p class="kicker">El origen</p>
+      <h2 id="tituloBelen">Belén, un valle de sabores</h2>
+      <p>
+        Belén está en el corazón de Catamarca, entre valles y montañas, con una tradición
+        productiva que combina el trabajo de la tierra, la cría de animales y la artesanía.
+        La altura, el sol intenso y el agua de los ríos de la zona dan a sus productos un
+        carácter propio.
+      </p>
+      <p>
+        Esta página reúne productos de pequeños productores y emprendedores locales:
+        quesos de cabra, conservas, aceitunas, miel, vinos y textiles.
+      </p>
+
+      <ul class="lista-check">
+        <li>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>
+          <span>Producción a pequeña escala, con elaboración artesanal.</span>
+        </li>
+        <li>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>
+          <span>Productos de la zona, sin intermediarios innecesarios.</span>
+        </li>
+        <li>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>
+          <span>Pedidos por encargo y opciones de regalo.</span>
+        </li>
+      </ul>
+
+      <blockquote class="cita">
+        �?oLo que se hace despacio, con las manos y con la tierra, se nota en el sabor.�?�
+        <footer>Productores de Belén, Catamarca</footer>
+      </blockquote>
+    </div>
+
+    <div class="belen__foto">
+      <img src="assets/img/tejidos.svg" alt="Tejidos artesanales y productos regionales de Belén" loading="lazy" />
+      <span class="belen__sello">Hecho en Belén · Catamarca</span>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CONTACTO ================= -->
+<section class="contacto" id="contacto" aria-labelledby="tituloContacto">
+  <div class="contenedor contacto__grid">
+    <div>
+      <p class="kicker">Pedidos</p>
+      <h2 id="tituloContacto">Hacé tu pedido</h2>
+      <p>
+        Completá el formulario y te respondemos con disponibilidad, precios y formas de entrega.
+        También podés consultar por combos y cajas de regalo.
+      </p>
+
+      <div class="datos" style="margin-top:1.6rem">
+        <div class="dato">
+          <div class="dato__icono" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s-7-5.2-7-11a7 7 0 1114 0c0 5.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>
+          </div>
+          <div>
+            <h4>Ubicación</h4>
+            <p>Belén, Departamento Belén, Catamarca, Argentina.</p>
+          </div>
+        </div>
+        <div class="dato">
+          <div class="dato__icono" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
+          </div>
+          <div>
+            <h4>Correo</h4>
+            <p><a href="mailto:lozacecilia25@gmail.com">lozacecilia25@gmail.com</a></p>
+          </div>
+        </div>
+        <div class="dato">
+          <div class="dato__icono" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+          </div>
+          <div>
+            <h4>Horarios de atención</h4>
+            <p>Lunes a sábado, de 9 a 18 h. Pedidos por encargo.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Formulario de demostración: no envía datos a ningún servidor -->
+    <form class="form" id="formPedido" novalidate>
+      <div class="campo">
+        <label for="nombre">Nombre y apellido</label>
+        <input id="nombre" name="nombre" type="text" autocomplete="name" placeholder="Tu nombre" required />
+      </div>
+      <div class="campo">
+        <label for="email">Correo electrónico</label>
+        <input id="email" name="email" type="email" autocomplete="email" placeholder="tu@correo.com" required />
+      </div>
+      <div class="campo">
+        <label for="producto">Producto de interés</label>
+        <select id="producto" name="producto">
+          <option>Quesos de cabra</option>
+          <option>Dulces y conservas</option>
+          <option>Aceitunas y aceite de oliva</option>
+          <option>Miel</option>
+          <option>Vinos de altura</option>
+          <option>Textiles y artesanías</option>
+          <option>Caja de regalo</option>
+        </select>
+      </div>
+      <div class="campo">
+        <label for="mensaje">Mensaje</label>
+        <textarea id="mensaje" name="mensaje" placeholder="Contame qué necesitás, cantidad y forma de entrega."></textarea>
+      </div>
+      <button class="btn btn--primario" type="submit" style="width:100%;justify-content:center">Enviar consulta</button>
+      <p class="form__nota" id="formNota">Formulario de demostración: no envía datos. Conectalo a tu correo o WhatsApp para recibir pedidos.</p>
+    </form>
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer class="pie">
+  <div class="contenedor pie__grid">
+    <p style="margin:0">© <span id="anio">2026</span> Sabores de Belén · Productos regionales de Belén, Catamarca.</p>
+    <p style="margin:0"><a href="#inicio">Volver arriba</a></p>
+  </div>
+</footer>
+
+<script>
+  // Año actual
+  document.getElementById('anio').textContent = new Date().getFullYear();
+
+  // Menú móvil
+  const toggle = document.getElementById('navToggle');
+  const links = document.getElementById('navLinks');
+  toggle.addEventListener('click', () => {
+    const abierto = links.classList.toggle('abierto');
+    toggle.setAttribute('aria-expanded', String(abierto));
+  });
+  links.addEventListener('click', (e) => {
+    if (e.target.tagName === 'A') {
+      links.classList.remove('abierto');
+      toggle.setAttribute('aria-expanded', 'false');
+    }
+  });
+
+  // Filtros de productos
+  const filtros = document.querySelectorAll('.filtro');
+  const cards = document.querySelectorAll('#grillaProductos .card');
+  filtros.forEach((btn) => {
+    btn.addEventListener('click', () => {
+      filtros.forEach((b) => b.setAttribute('aria-pressed', 'false'));
+      btn.setAttribute('aria-pressed', 'true');
+      const cat = btn.dataset.filtro;
+      cards.forEach((card) => {
+        const mostrar = cat === 'todos' || card.dataset.categoria === cat;
+        card.hidden = !mostrar;
+      });
+    });
+  });
+
+  // Formulario (demostración)
+  const form = document.getElementById('formPedido');
+  const nota = document.getElementById('formNota');
+  form.addEventListener('submit', (e) => {
+    e.preventDefault();
+    if (!form.checkValidity()) {
+      form.reportValidity();
+      return;
+    }
+    const nombre = document.getElementById('nombre').value.trim();
+    nota.textContent = `¡Gracias, ${nombre}! Este formulario es una demostración y todavía no envía la consulta.`;
+    nota.style.color = '#6b7a4f';
+    form.reset();
+  });
+</script>
+</body>
+</html>
