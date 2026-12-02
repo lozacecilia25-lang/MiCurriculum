@@ -10,6 +10,8 @@ Repositorio del proyecto personal de **Patricia Cecilia Loza**, con documentos y
 | `Introduccion_a_Git_y_GitHub.docx` | Guía formal de Git y GitHub: conceptos, comandos, cuándo aplicarlos y en qué programas. |
 | `productos-regionales.html` | Página web de productos regionales de Belén, Catamarca. |
 | `assets/img/` | Ilustraciones SVG de los productos (hero, quesos, dulces, aceitunas, miel y tejidos). |
+| `bar-matavima/` | Página web del Bar MATAVIMA: menú, horarios y reservas por WhatsApp. |
+| `.nojekyll` | Indica a GitHub Pages que sirva los archivos tal cual, sin procesarlos con Jekyll. |
 | `AGENTS.md` | Reglas de trabajo acordadas para las tareas de Git en esta carpeta. |
 | `HISTORIAL.md` | Registro cronológico detallado de las acciones realizadas. |
 | `.gitignore` | Excluye archivos temporales de Word (`~$*`). |
@@ -32,7 +34,8 @@ Repositorio del proyecto personal de **Patricia Cecilia Loza**, con documentos y
 
 - Repositorio clonado, configurado y sincronizado con `origin/main`.
 - Página de productos regionales publicada en el repositorio.
-- Último commit: pendiente de confirmar tras subir la página.
+- Página del Bar MATAVIMA publicada en el repositorio, lista para GitHub Pages.
+- Último commit: pendiente de confirmar tras subir el bar.
 
 ## Página de productos regionales
 
@@ -45,6 +48,22 @@ Repositorio del proyecto personal de **Patricia Cecilia Loza**, con documentos y
 
 > Nota: la generación de imágenes por IA no estuvo disponible (error de credenciales del servicio), por lo que se usaron ilustraciones vectoriales locales. Se pueden reemplazar por fotos reales manteniendo los mismos nombres de archivo.
 
+## Página del Bar MATAVIMA
+
+`bar-matavima/index.html` es el sitio del bar de barrio, pensado para los vecinos:
+
+- **Reserva por WhatsApp**: formulario con nombre, personas, día y horario que arma el mensaje y abre WhatsApp. Valida que el día sea viernes, sábado o domingo.
+- **Menú con precios y filtros**: sándwiches, pizzas, comidas típicas, opciones veganas y vegetarianas, y bebidas.
+- **Datos del negocio**: Barrio Luis Franco, Casa 23, Belén, Catamarca; atención viernes, sábados y domingos; WhatsApp +54 9 383 569 7717.
+- **Estado automático**: cartel de abierto/cerrado según el día y la hora.
+- **Ubicación**: enlace a Google Maps y botón para pedir la ubicación por WhatsApp.
+- **Diseño propio**: logo en SVG (escudo con mate y bombilla) e ilustración del bar.
+
+**Publicación (GitHub Pages)**: https://lozacecilia25-lang.github.io/MiCurriculum/bar-matavima/
+
+> Para activarla: en GitHub, `Settings` → `Pages` → Source: *Deploy from a branch* → Branch: `main` / carpeta `/ (root)` → `Save`.
+> La copia editable del proyecto está en `C:\IAGenerativa\Bar_MATAVIMA` (con `LEEME.txt` para cambiar precios, horarios y número).
+
 ## Historial
 
 El detalle completo de cada acción está en [HISTORIAL.md](./HISTORIAL.md).
@@ -55,6 +74,7 @@ El detalle completo de cada acción está en [HISTORIAL.md](./HISTORIAL.md).
 - **2026-11-27**: Configuración de identidad Git (`PATRICIA CECILIA LOZA` / `lozacecilia25@gmail.com`) y actualización de `Mis_Datos.docx` con datos profesionales completos.
 - **2026-11-28**: Creación de `Introduccion_a_Git_y_GitHub.docx`, acceso directo en el escritorio y `.gitignore` para temporales de Word.
 - **2026-12-01**: Revisión de estado del repositorio, puesta al día de `README.md` e `HISTORIAL.md` y creación de la página `productos-regionales.html` con sus ilustraciones SVG.
+- **2026-12-01**: Creación de la página del Bar MATAVIMA (`bar-matavima/`) con logo propio, menú, horarios y reservas por WhatsApp; agregado `.nojekyll` y publicación en el repositorio.
 
 ## Notas
 

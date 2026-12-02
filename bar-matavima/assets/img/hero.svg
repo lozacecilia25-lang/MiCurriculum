@@ -1,0 +1,193 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Ilustración de una barra de bar con pizza, sándwich, mate y empanadas">
+  <defs>
+    <linearGradient id="hbFondo" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#170c08"/>
+      <stop offset="0.55" stop-color="#2a1610"/>
+      <stop offset="1" stop-color="#3a1d12"/>
+    </linearGradient>
+    <radialGradient id="hbLuz" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ffcf7a" stop-opacity="0.5"/>
+      <stop offset="0.5" stop-color="#ff9d3f" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#ff9d3f" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="hbBombilla" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ffe9b0" stop-opacity="0.95"/>
+      <stop offset="0.35" stop-color="#ffc25e" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#ff9d3f" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="hbMadera" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#5a3320"/>
+      <stop offset="0.08" stop-color="#472716"/>
+      <stop offset="1" stop-color="#25130c"/>
+    </linearGradient>
+    <linearGradient id="hbMasa" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e8bb7a"/>
+      <stop offset="1" stop-color="#c98a4a"/>
+    </linearGradient>
+    <linearGradient id="hbQueso" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f3d79b"/>
+      <stop offset="1" stop-color="#dbb069"/>
+    </linearGradient>
+    <linearGradient id="hbVerde" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#4a6236"/>
+      <stop offset="1" stop-color="#2c3d20"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1600" height="1000" fill="url(#hbFondo)"/>
+  <ellipse cx="800" cy="120" rx="900" ry="620" fill="url(#hbLuz)"/>
+
+  <!-- bokeh -->
+  <g fill="#ffb35c">
+    <circle cx="180" cy="210" r="60" opacity="0.07"/>
+    <circle cx="520" cy="120" r="90" opacity="0.05"/>
+    <circle cx="1020" cy="200" r="70" opacity="0.06"/>
+    <circle cx="1400" cy="130" r="100" opacity="0.05"/>
+    <circle cx="1240" cy="330" r="50" opacity="0.06"/>
+    <circle cx="330" cy="380" r="40" opacity="0.05"/>
+  </g>
+
+  <!-- lámparas -->
+  <g>
+    <g stroke="#2a1a12" stroke-width="4">
+      <line x1="260" y1="0" x2="260" y2="150"/>
+      <line x1="800" y1="0" x2="800" y2="110"/>
+      <line x1="1330" y1="0" x2="1330" y2="170"/>
+    </g>
+    <circle cx="260" cy="150" r="80" fill="url(#hbBombilla)"/>
+    <circle cx="800" cy="110" r="90" fill="url(#hbBombilla)"/>
+    <circle cx="1330" cy="170" r="75" fill="url(#hbBombilla)"/>
+    <path d="M248 132 h24 v18 a12 12 0 0 1 -24 0 z" fill="#ffdd9a"/>
+    <path d="M786 88 h28 v20 a14 14 0 0 1 -28 0 z" fill="#ffdd9a"/>
+    <path d="M1316 152 h28 v20 a14 14 0 0 1 -28 0 z" fill="#ffdd9a"/>
+  </g>
+
+  <!-- barra -->
+  <rect y="740" width="1600" height="260" fill="url(#hbMadera)"/>
+  <rect y="740" width="1600" height="10" fill="#7d4a2c" opacity="0.9"/>
+  <rect y="752" width="1600" height="3" fill="#1c0e08" opacity="0.6"/>
+  <g stroke="#1f100a" stroke-width="3" opacity="0.45">
+    <line x1="0" y1="830" x2="1600" y2="830"/>
+    <line x1="0" y1="930" x2="1600" y2="930"/>
+  </g>
+  <g stroke="#6b3f26" stroke-width="2" opacity="0.35">
+    <path d="M120 760 q40 40 90 60"/>
+    <path d="M640 760 q-30 50 -10 90"/>
+    <path d="M980 760 q30 60 10 110"/>
+    <path d="M1420 760 q-40 50 -20 100"/>
+  </g>
+
+  <!-- pizza -->
+  <g>
+    <ellipse cx="390" cy="745" rx="215" ry="30" fill="#140a06" opacity="0.55"/>
+    <circle cx="380" cy="565" r="172" fill="url(#hbMasa)"/>
+    <circle cx="380" cy="560" r="150" fill="#d9a05a"/>
+    <circle cx="380" cy="558" r="132" fill="#b5432c"/>
+    <circle cx="380" cy="556" r="120" fill="url(#hbQueso)"/>
+    <g fill="#a8452c" opacity="0.85">
+      <circle cx="330" cy="500" r="26"/>
+      <circle cx="424" cy="484" r="24"/>
+      <circle cx="466" cy="556" r="26"/>
+      <circle cx="404" cy="600" r="27"/>
+      <circle cx="320" cy="598" r="24"/>
+      <circle cx="362" cy="552" r="22"/>
+    </g>
+    <g fill="#8f2f22">
+      <circle cx="330" cy="500" r="16"/>
+      <circle cx="424" cy="484" r="15"/>
+      <circle cx="466" cy="556" r="16"/>
+      <circle cx="404" cy="600" r="17"/>
+      <circle cx="320" cy="598" r="15"/>
+      <circle cx="362" cy="552" r="14"/>
+    </g>
+    <g fill="#4d6637">
+      <ellipse cx="384" cy="530" rx="16" ry="8" transform="rotate(-20 384 530)"/>
+      <ellipse cx="438" cy="590" rx="15" ry="7" transform="rotate(30 438 590)"/>
+      <ellipse cx="300" cy="560" rx="14" ry="7" transform="rotate(15 300 560)"/>
+    </g>
+    <path d="M380 560 L380 388" stroke="#b98a52" stroke-width="3" opacity="0.35"/>
+  </g>
+
+  <!-- sándwich -->
+  <g>
+    <ellipse cx="762" cy="748" rx="150" ry="24" fill="#140a06" opacity="0.55"/>
+    <rect x="646" y="702" width="232" height="40" rx="14" fill="#d9a05a"/>
+    <path d="M650 704 q116 26 224 0" stroke="#b07b3d" stroke-width="5" fill="none" opacity="0.6"/>
+    <path d="M640 700 q30 -18 60 0 q30 18 60 0 q30 -18 60 0 q30 18 60 0 q20 -12 42 2 l0 16 q-20 -10 -42 2 q-30 18 -60 0 q-30 -18 -60 0 q-30 18 -60 0 q-20 -10 -40 2 z" fill="#5f7a41"/>
+    <rect x="652" y="676" width="220" height="16" rx="7" fill="#b5432c"/>
+    <rect x="652" y="662" width="220" height="16" rx="7" fill="#f0c674"/>
+    <path d="M646 664 q0 -66 116 -66 q116 0 116 66 z" fill="#e0ad66"/>
+    <path d="M646 664 q0 -66 116 -66 q116 0 116 66 q-116 -22 -232 0 z" fill="#eab97a" opacity="0.75"/>
+    <g fill="#f7e2b8" opacity="0.8">
+      <circle cx="700" cy="622" r="3.4"/>
+      <circle cx="748" cy="608" r="3.4"/>
+      <circle cx="806" cy="612" r="3.4"/>
+      <circle cx="856" cy="628" r="3.4"/>
+      <circle cx="776" cy="638" r="3"/>
+    </g>
+    <line x1="762" y1="600" x2="762" y2="536" stroke="#c9a06a" stroke-width="6" stroke-linecap="round"/>
+    <circle cx="762" cy="528" r="15" fill="url(#hbVerde)"/>
+  </g>
+
+  <!-- mate -->
+  <g>
+    <ellipse cx="1080" cy="748" rx="105" ry="20" fill="#140a06" opacity="0.55"/>
+    <path d="M1018 612 C1018 690 1042 734 1080 742 C1118 734 1142 690 1142 612 Z" fill="#8a5a34"/>
+    <path d="M1018 612 C1018 690 1042 734 1080 742 L1080 612 Z" fill="#a9744a" opacity="0.55"/>
+    <ellipse cx="1080" cy="612" rx="62" ry="18" fill="#3f2617"/>
+    <ellipse cx="1080" cy="610" rx="62" ry="18" fill="none" stroke="#e6cba6" stroke-width="9"/>
+    <path d="M1096 606 C1104 566 1114 542 1140 522" stroke="#d9a94f" stroke-width="9" fill="none" stroke-linecap="round"/>
+    <circle cx="1142" cy="520" r="9" fill="#e8bd6b"/>
+    <g stroke="#f7e6c8" stroke-width="5" fill="none" stroke-linecap="round" opacity="0.35">
+      <path d="M1056 584 q-14 -22 0 -44"/>
+      <path d="M1086 574 q-14 -26 0 -52"/>
+      <path d="M1114 586 q-12 -20 0 -40"/>
+    </g>
+  </g>
+
+  <!-- empanadas -->
+  <g>
+    <ellipse cx="1340" cy="748" rx="150" ry="24" fill="#140a06" opacity="0.55"/>
+    <path d="M1230 690 q110 46 220 0 q-8 54 -110 62 q-102 -8 -110 -62 z" fill="#4e3121"/>
+    <ellipse cx="1340" cy="690" rx="110" ry="26" fill="#5f3c28"/>
+    <g>
+      <g transform="translate(1288 664) rotate(-16)">
+        <path d="M-52 0 A52 52 0 0 1 52 0 Z" fill="url(#hbMasa)"/>
+        <path d="M-52 0 A52 52 0 0 1 52 0" fill="none" stroke="#b07b3d" stroke-width="5"/>
+        <g fill="#c98a4a">
+          <circle cx="-40" cy="-6" r="5"/><circle cx="-24" cy="-12" r="5"/><circle cx="-8" cy="-15" r="5"/>
+          <circle cx="8" cy="-15" r="5"/><circle cx="24" cy="-12" r="5"/><circle cx="40" cy="-6" r="5"/>
+        </g>
+      </g>
+      <g transform="translate(1394 658) rotate(12)">
+        <path d="M-52 0 A52 52 0 0 1 52 0 Z" fill="#e3b273"/>
+        <path d="M-52 0 A52 52 0 0 1 52 0" fill="none" stroke="#b07b3d" stroke-width="5"/>
+        <g fill="#c98a4a">
+          <circle cx="-40" cy="-6" r="5"/><circle cx="-24" cy="-12" r="5"/><circle cx="-8" cy="-15" r="5"/>
+          <circle cx="8" cy="-15" r="5"/><circle cx="24" cy="-12" r="5"/><circle cx="40" cy="-6" r="5"/>
+        </g>
+      </g>
+      <g transform="translate(1340 640)">
+        <path d="M-52 0 A52 52 0 0 1 52 0 Z" fill="url(#hbMasa)"/>
+        <path d="M-52 0 A52 52 0 0 1 52 0" fill="none" stroke="#b07b3d" stroke-width="5"/>
+        <g fill="#c98a4a">
+          <circle cx="-40" cy="-6" r="5"/><circle cx="-24" cy="-12" r="5"/><circle cx="-8" cy="-15" r="5"/>
+          <circle cx="8" cy="-15" r="5"/><circle cx="24" cy="-12" r="5"/><circle cx="40" cy="-6" r="5"/>
+        </g>
+      </g>
+    </g>
+  </g>
+
+  <!-- botella -->
+  <g>
+    <ellipse cx="1512" cy="748" rx="58" ry="16" fill="#140a06" opacity="0.55"/>
+    <path d="M1486 742 v-186 q0 -32 18 -46 v-42 h16 v42 q18 14 18 46 v186 z" fill="#2f4a26"/>
+    <rect x="1490" y="458" width="16" height="14" rx="4" fill="#d9a94f"/>
+    <rect x="1492" y="500" width="7" height="212" rx="4" fill="#ffffff" opacity="0.18"/>
+    <rect x="1480" y="560" width="44" height="70" rx="6" fill="#e8d3b0" opacity="0.14"/>
+  </g>
+
+  <!-- luz cálida -->
+  <rect width="1600" height="1000" fill="#ff8a3d" opacity="0.05"/>
+  <rect width="1600" height="1000" fill="url(#hbLuz)" opacity="0.22"/>
+</svg>

@@ -36,3 +36,8 @@ Registro cronológico de las acciones realizadas en este repositorio.
   - Se intentó generar imágenes con IA, pero el servicio respondió "Invalid credential"; se reemplazaron por ilustraciones vectoriales locales.
   - Verificación: página servida en local, carga sin errores de consola, filtros y menú móvil funcionando, codificación UTF-8 correcta.
   - Se actualizaron `README.md` y `HISTORIAL.md` con el detalle.
+- **Página del Bar MATAVIMA**: se creó la carpeta `C:\IAGenerativa\Bar_MATAVIMA` con `index.html`, logo SVG (escudo con mate y bombilla), ilustración de portada, `LEEME.txt` e historial propio.
+  - Contenido: portada con estado abierto/cerrado automático, menú de 30 platos con filtros (sándwiches, pizzas, típicas, veggie, bebidas), banda de comidas típicas de sábados y domingos, formulario de reserva que arma el mensaje de WhatsApp, horarios con el día actual resaltado, ubicación con Google Maps y botón flotante de WhatsApp.
+  - Verificación local: sin errores de consola, filtros con los conteos correctos (6/6/8/6/7), validación de día (solo viernes, sábado y domingo), mensaje de WhatsApp generado correctamente, sin desbordes horizontales a 390 px y menú móvil funcionando.
+  - Publicación: se copió el sitio a `bar-matavima/` dentro de este repositorio, se agregó `.nojekyll` y se preparó GitHub Pages.
+  - URL prevista: `https://lozacecilia25-lang.github.io/MiCurriculum/bar-matavima/` (requiere activar Pages en la configuración del repositorio).

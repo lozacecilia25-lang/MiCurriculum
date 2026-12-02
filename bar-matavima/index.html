@@ -1,0 +1,1160 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Bar MATAVIMA · Sándwiches, pizzas y comidas típicas · Belén, Catamarca</title>
+<meta name="description" content="Bar MATAVIMA, Barrio Luis Franco Casa 23, Belén, Catamarca. Sándwiches, pizzas y comidas típicas los sábados y domingos. Reservá tu mesa por WhatsApp." />
+<meta name="theme-color" content="#160f0c" />
+<link rel="icon" href="assets/img/logo-mark.svg" type="image/svg+xml" />
+<style>
+  :root{
+    --bg:#160f0c;
+    --bg-2:#1d1410;
+    --panel:#241a15;
+    --panel-2:#2b1f19;
+    --line:rgba(217,169,79,.22);
+    --line-suave:rgba(247,233,212,.12);
+    --texto:#f7e9d4;
+    --muted:#c3ae95;
+    --oro:#d9a94f;
+    --oro-claro:#f0c674;
+    --tierra:#b3472c;
+    --verde:#8fa36a;
+    --verde-oscuro:#3e5230;
+    --wa:#25d366;
+    --radio:18px;
+    --sombra:0 24px 50px -28px rgba(0,0,0,.85);
+    --serif:Georgia,"Times New Roman",serif;
+    --sans:"Segoe UI",system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif;
+  }
+  *{box-sizing:border-box}
+  [hidden]{display:none !important}
+  html{scroll-behavior:smooth;scroll-padding-top:86px}
+  body{
+    margin:0;background:var(--bg);color:var(--texto);
+    font-family:var(--sans);line-height:1.65;
+    -webkit-font-smoothing:antialiased;
+    color-scheme:dark;
+  }
+  img{max-width:100%;display:block}
+  a{color:inherit}
+  h1,h2,h3,h4{line-height:1.15;margin:0}
+  .contenedor{width:min(1180px,92vw);margin-inline:auto}
+
+  /* ---------- BOTONES ---------- */
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:.55rem;
+    padding:.9rem 1.5rem;border-radius:999px;text-decoration:none;
+    font-weight:800;font-size:.95rem;border:1px solid transparent;cursor:pointer;
+    font-family:inherit;transition:transform .18s,background .18s,color .18s,border-color .18s;
+  }
+  .btn:hover{transform:translateY(-2px)}
+  .btn svg{width:19px;height:19px;flex:none}
+  .btn--oro{background:var(--oro);color:#241708;box-shadow:0 14px 30px -16px rgba(217,169,79,.9)}
+  .btn--oro:hover{background:var(--oro-claro)}
+  .btn--wa{background:var(--wa);color:#062b14;box-shadow:0 14px 30px -16px rgba(37,211,102,.7)}
+  .btn--wa:hover{background:#3ee07b}
+  .btn--linea{border-color:rgba(247,233,212,.42);color:var(--texto);background:transparent}
+  .btn--linea:hover{background:rgba(247,233,212,.08);border-color:rgba(247,233,212,.7)}
+  .btn--ancho{width:100%}
+
+  /* ---------- NAV ---------- */
+  .nav{
+    position:sticky;top:0;z-index:60;
+    background:rgba(22,15,12,.88);
+    backdrop-filter:blur(12px);
+    border-bottom:1px solid var(--line-suave);
+  }
+  .nav__in{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.65rem 0}
+  .nav__marca{display:flex;align-items:center;text-decoration:none;flex:none}
+  .nav__marca img{height:48px;width:auto}
+  .nav__links{display:flex;align-items:center;gap:.25rem;list-style:none;margin:0;padding:0}
+  .nav__links a{
+    text-decoration:none;font-size:.92rem;font-weight:700;color:var(--muted);
+    padding:.55rem .8rem;border-radius:999px;transition:.18s;
+  }
+  .nav__links a:hover,.nav__links a:focus-visible{background:rgba(217,169,79,.14);color:var(--oro-claro)}
+  .nav__cta{display:flex;align-items:center;gap:.5rem}
+  .nav__toggle{
+    display:none;background:transparent;border:1px solid var(--line-suave);color:var(--texto);
+    border-radius:12px;padding:.45rem .7rem;font-size:1.2rem;line-height:1;cursor:pointer;
+  }
+  .nav__wa{padding:.6rem 1.1rem;font-size:.86rem}
+  .nav__wa span{display:none}
+
+  /* ---------- HERO ---------- */
+  .hero{
+    position:relative;isolation:isolate;overflow:hidden;
+    min-height:min(88vh,860px);display:flex;align-items:center;
+    border-bottom:1px solid var(--line-suave);
+  }
+  .hero__bg{
+    position:absolute;inset:0;z-index:-2;
+    background:url("assets/img/hero.svg") center/cover no-repeat,var(--bg-2);
+  }
+  .hero::after{
+    content:"";position:absolute;inset:0;z-index:-1;
+    background:
+      linear-gradient(100deg,rgba(18,10,7,.94) 0%,rgba(18,10,7,.78) 42%,rgba(18,10,7,.35) 100%),
+      linear-gradient(180deg,rgba(22,15,12,.4) 0%,transparent 30%,rgba(22,15,12,.85) 100%);
+  }
+  .hero__in{padding:clamp(3.5rem,9vw,6rem) 0 clamp(3rem,7vw,5rem);max-width:660px}
+  .hero__logo{width:min(420px,86vw);height:auto;margin-bottom:1.5rem;filter:drop-shadow(0 10px 26px rgba(0,0,0,.55))}
+  .hero h1{
+    font-family:var(--serif);font-size:clamp(2.1rem,5vw,3.4rem);
+    font-weight:700;margin-bottom:.9rem;letter-spacing:-.01em;
+  }
+  .hero h1 em{color:var(--oro-claro);font-style:italic}
+  .hero__bajada{font-size:clamp(1rem,1.7vw,1.12rem);color:#e6d6c1;max-width:52ch;margin:0 0 1.6rem}
+  .estado{
+    display:inline-flex;align-items:center;gap:.5rem;
+    font-size:.76rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;
+    border:1px solid var(--line);border-radius:999px;padding:.42rem .9rem;
+    color:var(--oro-claro);background:rgba(217,169,79,.08);margin-bottom:1.1rem;
+  }
+  .punto{width:8px;height:8px;border-radius:50%;background:var(--oro);flex:none}
+  .estado--abierto{color:#bff3cf;border-color:rgba(37,211,102,.4);background:rgba(37,211,102,.1)}
+  .estado--abierto .punto{background:var(--wa);box-shadow:0 0 0 3px rgba(37,211,102,.22)}
+  .estado--cerrado{color:#f2b8a6;border-color:rgba(179,71,44,.5);background:rgba(179,71,44,.12)}
+  .estado--cerrado .punto{background:#e2704f}
+  .acciones{display:flex;flex-wrap:wrap;gap:.75rem}
+  .hero__datos{
+    list-style:none;margin:2rem 0 0;padding:0;display:flex;flex-wrap:wrap;gap:.6rem 1.6rem;
+    font-size:.88rem;color:var(--muted);
+  }
+  .hero__datos li{display:flex;align-items:center;gap:.45rem}
+  .hero__datos svg{width:16px;height:16px;color:var(--oro);flex:none}
+
+  /* ---------- FRANJA DATOS ---------- */
+  .franja{background:var(--bg-2);border-bottom:1px solid var(--line-suave)}
+  .franja__grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line-suave)}
+  .dato{
+    background:var(--bg-2);padding:1.5rem 1.6rem;display:flex;gap:.9rem;align-items:flex-start;
+    text-decoration:none;transition:background .2s;
+  }
+  a.dato:hover{background:var(--panel)}
+  .dato__icono{
+    width:44px;height:44px;border-radius:13px;flex:none;display:grid;place-items:center;
+    background:rgba(217,169,79,.12);border:1px solid var(--line);color:var(--oro);
+  }
+  .dato__icono svg{width:21px;height:21px}
+  .dato h3{font-family:var(--sans);font-size:.74rem;letter-spacing:.16em;text-transform:uppercase;color:var(--oro);margin-bottom:.25rem}
+  .dato p{margin:0;font-size:.94rem;color:var(--texto)}
+  .dato small{display:block;font-size:.8rem;color:var(--muted);margin-top:.15rem}
+
+  /* ---------- SECCIONES ---------- */
+  section{padding:clamp(3.4rem,7vw,5.5rem) 0}
+  .cabecera{max-width:700px;margin-bottom:2.4rem}
+  .kicker{font-size:.74rem;font-weight:800;letter-spacing:.22em;text-transform:uppercase;color:var(--oro);margin:0 0 .6rem}
+  h2{font-family:var(--serif);font-size:clamp(1.9rem,4vw,2.9rem);margin-bottom:.6rem}
+  .cabecera p{margin:0;color:var(--muted);font-size:1.02rem}
+
+  /* ---------- MENÚ ---------- */
+  .banda{
+    display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:1.2rem;
+    background:linear-gradient(100deg,rgba(179,71,44,.28),rgba(179,71,44,.1) 60%,transparent);
+    border:1px solid rgba(217,169,79,.28);border-left:4px solid var(--tierra);
+    border-radius:var(--radio);padding:1.3rem 1.5rem;margin-bottom:2rem;
+  }
+  .banda h3{font-family:var(--serif);font-size:1.35rem;margin-bottom:.2rem}
+  .banda p{margin:0;color:var(--muted);font-size:.92rem}
+  .banda .kicker{margin-bottom:.3rem}
+
+  .filtros{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.8rem}
+  .filtro{
+    font-family:inherit;font-size:.86rem;font-weight:700;color:var(--muted);
+    background:transparent;border:1px solid var(--line-suave);border-radius:999px;
+    padding:.5rem 1.05rem;cursor:pointer;transition:.18s;
+  }
+  .filtro:hover{background:rgba(217,169,79,.1);color:var(--texto)}
+  .filtro[aria-pressed="true"]{background:var(--oro);border-color:var(--oro);color:#241708}
+
+  .grilla{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:1rem}
+  .plato{
+    background:var(--panel);border:1px solid var(--line-suave);border-radius:var(--radio);
+    padding:1.25rem 1.35rem;display:flex;flex-direction:column;gap:.5rem;
+    transition:transform .2s,border-color .2s,background .2s;
+  }
+  .plato:hover{transform:translateY(-3px);border-color:rgba(217,169,79,.4);background:var(--panel-2)}
+  .plato__cab{display:flex;align-items:baseline;justify-content:space-between;gap:1rem}
+  .plato h3{font-family:var(--sans);font-size:1.02rem;font-weight:800;letter-spacing:.01em}
+  .precio{
+    font-weight:800;font-size:.95rem;color:#241708;background:var(--oro);
+    border-radius:999px;padding:.15rem .65rem;white-space:nowrap;
+    font-variant-numeric:tabular-nums;
+    font-family:var(--sans);
+  }
+  .plato p{margin:0;font-size:.9rem;color:var(--muted)}
+  .chips{display:flex;flex-wrap:wrap;gap:.35rem;margin-top:.15rem}
+  .chip{
+    font-size:.68rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;
+    border-radius:999px;padding:.2rem .55rem;border:1px solid transparent;
+  }
+  .chip--vegano{color:#cdeab5;background:rgba(80,120,50,.25);border-color:rgba(143,163,106,.45)}
+  .chip--vegetariano{color:#e8d9a8;background:rgba(160,140,60,.18);border-color:rgba(200,175,90,.35)}
+  .chip--tipica{color:#f3c9b8;background:rgba(179,71,44,.22);border-color:rgba(210,110,80,.4)}
+  .menu__nota{font-size:.8rem;color:var(--muted);margin:1.6rem 0 0;max-width:70ch}
+
+  /* ---------- RESERVAS ---------- */
+  .reservas{background:linear-gradient(180deg,var(--bg),var(--bg-2))}
+  .reservas__grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,5vw,3.5rem);align-items:start}
+  .reservas h2{margin-bottom:.7rem}
+  .reservas__texto p{color:var(--muted);margin:0 0 1.6rem;max-width:48ch}
+  .pasos{list-style:none;margin:0 0 1.8rem;padding:0;display:grid;gap:.85rem}
+  .pasos li{display:flex;gap:.75rem;font-size:.94rem;align-items:flex-start;color:#e6d6c1}
+  .pasos b{
+    flex:none;width:26px;height:26px;border-radius:50%;display:grid;place-items:center;
+    background:rgba(217,169,79,.15);border:1px solid var(--line);color:var(--oro);
+    font-size:.78rem;margin-top:.15rem;
+  }
+  .contacto-directo{
+    display:flex;align-items:center;gap:.9rem;padding:1rem 1.15rem;border-radius:14px;
+    background:rgba(37,211,102,.08);border:1px solid rgba(37,211,102,.28);text-decoration:none;
+  }
+  .contacto-directo svg{width:26px;height:26px;color:var(--wa);flex:none}
+  .contacto-directo strong{display:block;font-size:.95rem}
+  .contacto-directo small{color:var(--muted);font-size:.82rem}
+
+  .form{
+    background:var(--panel);border:1px solid var(--line-suave);border-radius:var(--radio);
+    padding:clamp(1.3rem,3vw,1.8rem);box-shadow:var(--sombra);
+  }
+  .form__titulo{font-family:var(--serif);font-size:1.3rem;margin-bottom:1rem}
+  .campo{display:flex;flex-direction:column;gap:.35rem;margin-bottom:.9rem}
+  .campo label{font-size:.8rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+  .campo input,.campo select,.campo textarea{
+    font-family:inherit;font-size:.95rem;padding:.72rem .85rem;border-radius:12px;
+    border:1px solid rgba(247,233,212,.2);background:#1a120e;color:var(--texto);
+    color-scheme:dark;
+  }
+  .campo textarea{min-height:76px;resize:vertical}
+  .campo input::placeholder,.campo textarea::placeholder{color:#8d7a68}
+  .campo input:focus,.campo select:focus,.campo textarea:focus{
+    outline:2px solid rgba(217,169,79,.4);border-color:var(--oro);
+  }
+  .campo--error input,.campo--error select{border-color:#e2704f;outline-color:rgba(226,112,79,.4)}
+  .fila{display:grid;grid-template-columns:1fr 1fr;gap:.9rem}
+  .aviso{
+    margin:0 0 .9rem;font-size:.86rem;color:#f2b8a6;
+    background:rgba(179,71,44,.14);border:1px solid rgba(179,71,44,.4);
+    border-radius:10px;padding:.6rem .8rem;
+  }
+  .aviso--ok{color:#bfe9c9;background:rgba(37,211,102,.1);border-color:rgba(37,211,102,.35)}
+  .form__nota{font-size:.76rem;color:var(--muted);margin:.7rem 0 0;text-align:center}
+  .form__nota a{color:var(--oro-claro)}
+
+  /* ---------- HORARIOS ---------- */
+  .horarios__grid{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(2rem,5vw,3.5rem);align-items:start}
+  .tabla-horarios{width:100%;border-collapse:collapse;font-size:.95rem}
+  .tabla-horarios th,.tabla-horarios td{
+    text-align:left;padding:.8rem .9rem;border-bottom:1px solid var(--line-suave);
+    vertical-align:top;
+  }
+  .tabla-horarios thead th{
+    font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:var(--oro);
+    border-bottom:1px solid var(--line);
+  }
+  .tabla-horarios tbody th{font-weight:700;width:42%}
+  .tabla-horarios td{color:var(--muted)}
+  .tabla-horarios tr.hoy th,.tabla-horarios tr.hoy td{background:rgba(217,169,79,.08);color:var(--texto)}
+  .tabla-horarios tr.hoy th::after{
+    content:"HOY";font-size:.6rem;letter-spacing:.12em;color:#241708;background:var(--oro);
+    border-radius:999px;padding:.1rem .4rem;margin-left:.5rem;vertical-align:middle;
+  }
+  .nota-tipicas{
+    background:var(--panel);border:1px solid var(--line);border-radius:var(--radio);
+    padding:1.4rem 1.5rem;
+  }
+  .nota-tipicas h3{font-family:var(--serif);font-size:1.2rem;margin-bottom:.4rem;color:var(--oro-claro)}
+  .nota-tipicas p{margin:0 0 .9rem;font-size:.92rem;color:var(--muted)}
+  .nota-tipicas ul{margin:0;padding-left:1.1rem;font-size:.9rem;color:#e6d6c1}
+  .nota-tipicas li{margin-bottom:.25rem}
+
+  /* ---------- UBICACIÓN ---------- */
+  .ubicacion{background:var(--bg-2);border-top:1px solid var(--line-suave);border-bottom:1px solid var(--line-suave)}
+  .ubicacion__grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,5vw,3.5rem);align-items:center}
+  .mapa{
+    position:relative;border-radius:var(--radio);overflow:hidden;border:1px solid var(--line);
+    background:
+      radial-gradient(circle at 30% 30%,rgba(217,169,79,.12),transparent 60%),
+      repeating-linear-gradient(0deg,transparent 0 38px,rgba(247,233,212,.06) 38px 39px),
+      repeating-linear-gradient(90deg,transparent 0 38px,rgba(247,233,212,.06) 38px 39px),
+      #1a120e;
+    min-height:280px;display:grid;place-items:center;padding:2rem;text-align:center;
+  }
+  .mapa__pin{
+    width:66px;height:66px;border-radius:50%;display:grid;place-items:center;
+    background:rgba(179,71,44,.2);border:1px solid rgba(217,169,79,.45);color:var(--oro);
+    margin:0 auto 1rem;
+  }
+  .mapa__pin svg{width:30px;height:30px}
+  .mapa h3{font-family:var(--serif);font-size:1.3rem;margin-bottom:.3rem}
+  .mapa p{margin:0 0 1.2rem;color:var(--muted);font-size:.92rem}
+  .direccion{
+    display:flex;gap:.75rem;align-items:flex-start;margin-top:1.4rem;
+    padding-top:1.4rem;border-top:1px solid var(--line-suave);
+  }
+  .direccion svg{width:20px;height:20px;color:var(--oro);flex:none;margin-top:.2rem}
+  .direccion p{margin:0;font-size:.92rem;color:var(--muted)}
+  .direccion strong{display:block;color:var(--texto);font-size:.98rem}
+
+  /* ---------- FOOTER ---------- */
+  footer.pie{background:#120c09;padding:2.5rem 0 2rem;border-top:1px solid var(--line)}
+  .pie__grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;align-items:start}
+  .pie__marca{display:flex;align-items:center;gap:.8rem;margin-bottom:.8rem}
+  .pie__marca img{height:54px;width:auto}
+  .pie p{margin:0;font-size:.86rem;color:var(--muted)}
+  .pie h4{
+    font-family:var(--sans);font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;
+    color:var(--oro);margin-bottom:.6rem;
+  }
+  .pie ul{list-style:none;margin:0;padding:0;display:grid;gap:.35rem;font-size:.86rem;color:var(--muted)}
+  .pie a{text-decoration:none;color:var(--muted)}
+  .pie a:hover{color:var(--oro-claro);text-decoration:underline}
+  .pie__legal{
+    margin-top:2rem;padding-top:1.2rem;border-top:1px solid var(--line-suave);
+    display:flex;flex-wrap:wrap;justify-content:space-between;gap:.6rem;
+    font-size:.78rem;color:#9c8a76;
+  }
+
+  /* ---------- WHATSAPP FLOTANTE ---------- */
+  .wa-flotante{
+    position:fixed;right:18px;bottom:18px;z-index:70;
+    width:58px;height:58px;border-radius:50%;display:grid;place-items:center;
+    background:var(--wa);color:#062b14;box-shadow:0 14px 30px -8px rgba(0,0,0,.7),0 0 0 6px rgba(37,211,102,.12);
+    text-decoration:none;transition:transform .2s;
+  }
+  .wa-flotante:hover{transform:scale(1.07)}
+  .wa-flotante svg{width:30px;height:30px}
+  .wa-flotante::after{
+    content:"Reservar por WhatsApp";position:absolute;right:70px;white-space:nowrap;
+    background:#241708;color:var(--texto);font-size:.78rem;font-weight:700;
+    padding:.4rem .7rem;border-radius:8px;border:1px solid var(--line);
+    opacity:0;pointer-events:none;transition:.2s;
+  }
+  .wa-flotante:hover::after{opacity:1}
+
+  /* ---------- RESPONSIVE ---------- */
+  @media (max-width:960px){
+    .reservas__grid,.horarios__grid,.ubicacion__grid{grid-template-columns:1fr}
+    .franja__grid{grid-template-columns:1fr}
+    .pie__grid{grid-template-columns:1fr 1fr}
+    .nav__links{
+      position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:stretch;
+      background:rgba(22,15,12,.98);border-bottom:1px solid var(--line);
+      padding:.8rem;gap:.2rem;display:none;
+    }
+    .nav__links.abierto{display:flex}
+    .nav__links a{padding:.8rem 1rem}
+    .nav__toggle{display:block}
+    .nav__cta .nav__wa span{display:inline}
+  }
+  @media (max-width:620px){
+    .nav__marca img{height:40px}
+    .hero{min-height:auto}
+    .hero__in{padding:3rem 0 3.2rem}
+    .franja__grid{gap:1px}
+    .fila{grid-template-columns:1fr}
+    .pie__grid{grid-template-columns:1fr}
+    .wa-flotante{width:54px;height:54px;right:14px;bottom:14px}
+  }
+  @media (prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto}
+    *{transition:none !important;animation:none !important}
+  }
+</style>
+</head>
+<body>
+
+<!-- ================= NAV ================= -->
+<header class="nav">
+  <div class="contenedor nav__in">
+    <a class="nav__marca" href="#inicio" aria-label="Bar MATAVIMA, ir al inicio">
+      <img src="assets/img/logo.svg" alt="Bar MATAVIMA" width="780" height="220" />
+    </a>
+
+    <button class="nav__toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks" aria-label="Abrir menú">☰</button>
+
+    <ul class="nav__links" id="navLinks">
+      <li><a href="#menu">Menú</a></li>
+      <li><a href="#reservas">Reservas</a></li>
+      <li><a href="#horarios">Horarios</a></li>
+      <li><a href="#ubicacion">Ubicación</a></li>
+    </ul>
+
+    <div class="nav__cta">
+      <a class="btn btn--wa nav__wa" href="https://wa.me/5493835697717" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12.8 12.8 0 0 0-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
+        Reservar
+      </a>
+    </div>
+  </div>
+</header>
+
+<!-- ================= HERO ================= -->
+<section class="hero" id="inicio">
+  <div class="hero__bg" aria-hidden="true"></div>
+  <div class="contenedor">
+    <div class="hero__in">
+      <img class="hero__logo" src="assets/img/logo.svg" alt="Bar MATAVIMA" width="780" height="220" />
+      <span class="estado" id="estadoHero">Viernes · Sábados · Domingos</span>
+      <h1>Sándwiches, pizzas y<br /><em>comida de barrio</em></h1>
+      <p class="hero__bajada">
+        En el Barrio Luis Franco, Casa 23. Abrimos viernes, sábados y domingos
+        con sándwiches, pizzas al horno y las comidas típicas del fin de semana.
+      </p>
+      <div class="acciones">
+        <a class="btn btn--wa" href="https://wa.me/5493835697717" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12.8 12.8 0 0 0-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
+          Reservar mesa por WhatsApp
+        </a>
+        <a class="btn btn--linea" href="#menu">Ver el menú</a>
+      </div>
+      <ul class="hero__datos">
+        <li>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 21s-7-5.2-7-11a7 7 0 1 1 14 0c0 5.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>
+          Barrio Luis Franco, Casa 23
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+          Viernes a domingo
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H8l-5 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+          +54 9 383 569 7717
+        </li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ================= DATOS RÁPIDOS ================= -->
+<div class="franja">
+  <div class="contenedor franja__grid">
+    <a class="dato" href="https://www.google.com/maps/search/?api=1&query=Bar+Matavima+Barrio+Luis+Franco+Casa+23+Belen+Catamarca" target="_blank" rel="noopener">
+      <div class="dato__icono" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s-7-5.2-7-11a7 7 0 1 1 14 0c0 5.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>
+      </div>
+      <div>
+        <h3>Dónde estamos</h3>
+        <p>Barrio Luis Franco, Casa 23</p>
+        <small>Belén, Catamarca · Ver en el mapa</small>
+      </div>
+    </a>
+
+    <div class="dato">
+      <div class="dato__icono" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+      </div>
+      <div>
+        <h3>Horarios</h3>
+        <p>Viernes, sábados y domingos</p>
+        <small>Ver horarios completos</small>
+      </div>
+    </div>
+
+    <a class="dato" href="https://wa.me/5493835697717" target="_blank" rel="noopener">
+      <div class="dato__icono" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12.8 12.8 0 0 0-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
+      </div>
+      <div>
+        <h3>Reservas</h3>
+        <p>+54 9 383 569 7717</p>
+        <small>Escribinos por WhatsApp</small>
+      </div>
+    </a>
+  </div>
+</div>
+
+<!-- ================= MENÚ ================= -->
+<section id="menu">
+  <div class="contenedor">
+    <div class="cabecera">
+      <p class="kicker">La carta</p>
+      <h2>Menú del bar</h2>
+      <p>Sándwiches, pizzas y comidas típicas. Los precios están en pesos argentinos; consultá disponibilidad por WhatsApp.</p>
+    </div>
+
+    <div class="banda">
+      <div>
+        <p class="kicker">Sábados y domingos</p>
+        <h3>Comidas típicas desde las 12</h3>
+        <p>Locro, mote, jigote y empanadas caseras. Hasta agotar stock.</p>
+      </div>
+      <a class="btn btn--linea" href="#reservas">Reservar para el fin de semana</a>
+    </div>
+
+    <div class="filtros" role="group" aria-label="Filtrar el menú por categoría">
+      <button class="filtro" data-filtro="todos" aria-pressed="true">Todo</button>
+      <button class="filtro" data-filtro="sandwiches" aria-pressed="false">Sándwiches</button>
+      <button class="filtro" data-filtro="pizzas" aria-pressed="false">Pizzas</button>
+      <button class="filtro" data-filtro="tipicas" aria-pressed="false">Típicas</button>
+      <button class="filtro" data-filtro="veggie" aria-pressed="false">Veggie</button>
+      <button class="filtro" data-filtro="bebidas" aria-pressed="false">Bebidas</button>
+    </div>
+
+    <!-- ================= MENÚ: PRECIOS =================
+         Para cambiar un precio, editá el texto dentro de <span class="precio">.
+         Para agregar un plato, copiá un <article class="plato"> completo.
+         Categorías posibles: sandwiches, pizzas, tipicas, veggie, bebidas.
+         Se pueden combinar (ej.: data-cat="pizzas veggie").
+         ================================================== -->
+    <div class="grilla" id="grillaMenu">
+
+      <!-- ---------- SÁNDWICHES ---------- -->
+      <article class="plato" data-cat="sandwiches">
+        <div class="plato__cab">
+          <h3>Milanesa de carne</h3>
+          <span class="precio">$ 6.500</span>
+        </div>
+        <p>Milanesa casera, lechuga, tomate y mayonesa, en pan de campo.</p>
+      </article>
+
+      <article class="plato" data-cat="sandwiches">
+        <div class="plato__cab">
+          <h3>Lomo salteado</h3>
+          <span class="precio">$ 7.800</span>
+        </div>
+        <p>Lomo a la plancha con cebolla, morrón y queso derretido.</p>
+      </article>
+
+      <article class="plato" data-cat="sandwiches">
+        <div class="plato__cab">
+          <h3>Pollo desmenuzado</h3>
+          <span class="precio">$ 6.300</span>
+        </div>
+        <p>Pollo cocido, lechuga, tomate y alioli de la casa.</p>
+      </article>
+
+      <article class="plato" data-cat="sandwiches">
+        <div class="plato__cab">
+          <h3>Bondiola braseada</h3>
+          <span class="precio">$ 7.500</span>
+        </div>
+        <p>Bondiola cocida lentamente con cebolla caramelizada.</p>
+      </article>
+
+      <article class="plato" data-cat="sandwiches">
+        <div class="plato__cab">
+          <h3>Jamón y queso</h3>
+          <span class="precio">$ 4.800</span>
+        </div>
+        <p>El clásico de siempre, con pan casero y queso abundante.</p>
+      </article>
+
+      <article class="plato" data-cat="sandwiches">
+        <div class="plato__cab">
+          <h3>Sándwich completo</h3>
+          <span class="precio">$ 8.900</span>
+        </div>
+        <p>Doble carne, huevo, jamón, queso y verduras frescas.</p>
+      </article>
+
+      <!-- ---------- PIZZAS ---------- -->
+      <article class="plato" data-cat="pizzas">
+        <div class="plato__cab">
+          <h3>Pizza de muzzarella</h3>
+          <span class="precio">$ 7.500</span>
+        </div>
+        <p>Salsa de tomate de la casa y muzzarella. Grande para compartir.</p>
+      </article>
+
+      <article class="plato" data-cat="pizzas">
+        <div class="plato__cab">
+          <h3>Pizza napolitana</h3>
+          <span class="precio">$ 8.500</span>
+        </div>
+        <p>Tomate en rodajas, ajo, albahaca y muzzarella.</p>
+      </article>
+
+      <article class="plato" data-cat="pizzas">
+        <div class="plato__cab">
+          <h3>Fugazzeta</h3>
+          <span class="precio">$ 8.800</span>
+        </div>
+        <p>Cebolla bien finita y mucho queso, al horno.</p>
+      </article>
+
+      <article class="plato" data-cat="pizzas">
+        <div class="plato__cab">
+          <h3>Especial MATAVIMA</h3>
+          <span class="precio">$ 10.500</span>
+        </div>
+        <p>Jamón, morrón, huevo duro, aceitunas y extra de queso.</p>
+        <div class="chips"><span class="chip chip--tipica">La de la casa</span></div>
+      </article>
+
+      <article class="plato" data-cat="pizzas">
+        <div class="plato__cab">
+          <h3>Pizza calabresa</h3>
+          <span class="precio">$ 9.800</span>
+        </div>
+        <p>Salame, morrón y cebolla sobre base de muzzarella.</p>
+      </article>
+
+      <article class="plato" data-cat="pizzas veggie">
+        <div class="plato__cab">
+          <h3>Pizza vegana</h3>
+          <span class="precio">$ 9.000</span>
+        </div>
+        <p>Queso vegetal, tomate y verduras asadas de estación.</p>
+        <div class="chips"><span class="chip chip--vegano">Vegano</span></div>
+      </article>
+
+      <!-- ---------- TÍPICAS ---------- -->
+      <article class="plato" data-cat="tipicas">
+        <div class="plato__cab">
+          <h3>Locro</h3>
+          <span class="precio">$ 6.800</span>
+        </div>
+        <p>Maíz blanco, porotos, zapallo y carne, cocido a fuego lento. Con pan casero.</p>
+        <div class="chips"><span class="chip chip--tipica">Sábado y domingo</span></div>
+      </article>
+
+      <article class="plato" data-cat="tipicas">
+        <div class="plato__cab">
+          <h3>Mote</h3>
+          <span class="precio">$ 6.200</span>
+        </div>
+        <p>Mote de maíz con carne y verduras, receta de la zona.</p>
+        <div class="chips"><span class="chip chip--tipica">Sábado y domingo</span></div>
+      </article>
+
+      <article class="plato" data-cat="tipicas">
+        <div class="plato__cab">
+          <h3>Jigote</h3>
+          <span class="precio">$ 6.800</span>
+        </div>
+        <p>Guiso de carne desmenuzada con papas y especias de la casa.</p>
+        <div class="chips"><span class="chip chip--tipica">Sábado y domingo</span></div>
+      </article>
+
+      <article class="plato" data-cat="tipicas">
+        <div class="plato__cab">
+          <h3>Empanadas de carne</h3>
+          <span class="precio">$ 1.300 c/u</span>
+        </div>
+        <p>Carne cortada a cuchillo, cebolla y huevo. Docena: $ 14.000.</p>
+      </article>
+
+      <article class="plato" data-cat="tipicas">
+        <div class="plato__cab">
+          <h3>Empanadas de pollo</h3>
+          <span class="precio">$ 1.300 c/u</span>
+        </div>
+        <p>Pollo cocido con cebolla y morrón. Docena: $ 14.000.</p>
+      </article>
+
+      <article class="plato" data-cat="tipicas">
+        <div class="plato__cab">
+          <h3>Empanadas de humita</h3>
+          <span class="precio">$ 1.200 c/u</span>
+        </div>
+        <p>Choclo cremoso con queso. Docena: $ 13.000.</p>
+      </article>
+
+      <article class="plato" data-cat="tipicas veggie">
+        <div class="plato__cab">
+          <h3>Empanadas de verdura</h3>
+          <span class="precio">$ 1.200 c/u</span>
+        </div>
+        <p>Verdura salteada y queso. Docena: $ 13.000.</p>
+        <div class="chips"><span class="chip chip--vegetariano">Vegetariano</span></div>
+      </article>
+
+      <!-- ---------- VEGGIE ---------- -->
+      <article class="plato" data-cat="veggie">
+        <div class="plato__cab">
+          <h3>Sándwich veggie</h3>
+          <span class="precio">$ 5.900</span>
+        </div>
+        <p>Berenjena asada, morrón, rúcula y queso vegano.</p>
+        <div class="chips"><span class="chip chip--vegano">Vegano</span></div>
+      </article>
+
+      <article class="plato" data-cat="veggie">
+        <div class="plato__cab">
+          <h3>Milanesa de berenjena</h3>
+          <span class="precio">$ 6.400</span>
+        </div>
+        <p>Con papas rústicas y ensalada de la casa.</p>
+        <div class="chips"><span class="chip chip--vegetariano">Vegetariano</span></div>
+      </article>
+
+      <article class="plato" data-cat="veggie tipicas">
+        <div class="plato__cab">
+          <h3>Locro vegano</h3>
+          <span class="precio">$ 5.900</span>
+        </div>
+        <p>Maíz, zapallo, porotos y verduras, sin carne. Con pan casero.</p>
+        <div class="chips">
+          <span class="chip chip--vegano">Vegano</span>
+          <span class="chip chip--tipica">Sábado y domingo</span>
+        </div>
+      </article>
+
+      <article class="plato" data-cat="veggie">
+        <div class="plato__cab">
+          <h3>Ensalada de la casa</h3>
+          <span class="precio">$ 3.900</span>
+        </div>
+        <p>Lechuga, tomate, zanahoria, choclo y huevo. Con aderezo a elección.</p>
+        <div class="chips"><span class="chip chip--vegetariano">Vegetariano</span></div>
+      </article>
+
+      <!-- ---------- BEBIDAS ---------- -->
+      <article class="plato" data-cat="bebidas">
+        <div class="plato__cab">
+          <h3>Gaseosa 500 ml</h3>
+          <span class="precio">$ 2.400</span>
+        </div>
+        <p>Línea Coca-Cola, Pepsi o Paso de los Toros.</p>
+      </article>
+
+      <article class="plato" data-cat="bebidas">
+        <div class="plato__cab">
+          <h3>Cerveza 1 litro</h3>
+          <span class="precio">$ 3.800</span>
+        </div>
+        <p>Bien fría, para compartir en la mesa.</p>
+      </article>
+
+      <article class="plato" data-cat="bebidas">
+        <div class="plato__cab">
+          <h3>Cerveza artesanal</h3>
+          <span class="precio">$ 4.500</span>
+        </div>
+        <p>Rubia o roja, de productores de la zona.</p>
+      </article>
+
+      <article class="plato" data-cat="bebidas">
+        <div class="plato__cab">
+          <h3>Vino de la casa</h3>
+          <span class="precio">$ 2.600</span>
+        </div>
+        <p>Copa de vino tinto o blanco.</p>
+      </article>
+
+      <article class="plato" data-cat="bebidas">
+        <div class="plato__cab">
+          <h3>Limonada de la casa</h3>
+          <span class="precio">$ 3.200</span>
+        </div>
+        <p>Limón, menta y hielo. Jarra para compartir.</p>
+      </article>
+
+      <article class="plato" data-cat="bebidas">
+        <div class="plato__cab">
+          <h3>Agua mineral</h3>
+          <span class="precio">$ 1.800</span>
+        </div>
+        <p>Con o sin gas, 500 ml.</p>
+      </article>
+
+      <article class="plato" data-cat="bebidas">
+        <div class="plato__cab">
+          <h3>Café</h3>
+          <span class="precio">$ 1.500</span>
+        </div>
+        <p>Chico o largo, al final de la comida.</p>
+      </article>
+
+    </div>
+
+    <p class="menu__nota">
+      Precios en pesos argentinos. Las comidas típicas se preparan solo sábados y domingos,
+      desde las 12:00 y hasta agotar stock. Consultá por opciones sin TACC o alergias al reservar.
+    </p>
+  </div>
+</section>
+
+<!-- ================= RESERVAS ================= -->
+<section class="reservas" id="reservas">
+  <div class="contenedor">
+    <div class="reservas__grid">
+      <div class="reservas__texto">
+        <p class="kicker">Reservá tu mesa</p>
+        <h2>Una mesa para tus vecinos</h2>
+        <p>
+          Completá los datos y el mensaje se abre en tu WhatsApp, listo para enviar.
+          Te confirmamos la reserva desde el bar.
+        </p>
+
+        <ol class="pasos">
+          <li><b>1</b><span>Elegí el día (viernes, sábado o domingo) y el horario.</span></li>
+          <li><b>2</b><span>Poné cuántas personas van a venir.</span></li>
+          <li><b>3</b><span>Enviá el mensaje por WhatsApp y esperá la confirmación.</span></li>
+        </ol>
+
+        <a class="contacto-directo" href="https://wa.me/5493835697717" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12.8 12.8 0 0 0-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
+          <span>
+            <strong>Escribir directo por WhatsApp</strong>
+            <small>+54 9 383 569 7717</small>
+          </span>
+        </a>
+      </div>
+
+      <form class="form" id="formReserva" novalidate>
+        <h3 class="form__titulo">Datos de la reserva</h3>
+
+        <div class="campo">
+          <label for="rNombre">Nombre y apellido</label>
+          <input id="rNombre" name="nombre" type="text" autocomplete="name" placeholder="Ej.: Cecilia Loza" required />
+        </div>
+
+        <div class="fila">
+          <div class="campo">
+            <label for="rPersonas">Personas</label>
+            <select id="rPersonas" name="personas">
+              <option value="1">1 persona</option>
+              <option value="2" selected>2 personas</option>
+              <option value="3">3 personas</option>
+              <option value="4">4 personas</option>
+              <option value="5">5 personas</option>
+              <option value="6">6 personas</option>
+              <option value="7">7 personas</option>
+              <option value="8">8 personas</option>
+              <option value="9">9 personas</option>
+              <option value="10">10 personas</option>
+              <option value="más de 10">Más de 10</option>
+            </select>
+          </div>
+
+          <div class="campo">
+            <label for="rFecha">Día</label>
+            <input id="rFecha" name="fecha" type="date" required />
+          </div>
+        </div>
+
+        <div class="campo">
+          <label for="rHora">Horario</label>
+          <select id="rHora" name="hora">
+            <optgroup label="Mediodía">
+              <option>12:00</option>
+              <option>12:30</option>
+              <option>13:00</option>
+              <option>13:30</option>
+              <option>14:00</option>
+            </optgroup>
+            <optgroup label="Noche">
+              <option selected>20:00</option>
+              <option>20:30</option>
+              <option>21:00</option>
+              <option>21:30</option>
+              <option>22:00</option>
+              <option>22:30</option>
+              <option>23:00</option>
+            </optgroup>
+          </select>
+        </div>
+
+        <div class="campo">
+          <label for="rNota">Comentario (opcional)</label>
+          <textarea id="rNota" name="nota" placeholder="Ej.: mesa afuera, cumpleaños, opción vegana..."></textarea>
+        </div>
+
+        <p class="aviso" id="aviso" role="alert" hidden></p>
+
+        <button class="btn btn--wa btn--ancho" type="submit">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12.8 12.8 0 0 0-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
+          Enviar reserva por WhatsApp
+        </button>
+        <p class="form__nota">Se abre WhatsApp con el mensaje armado. La reserva queda confirmada cuando el bar responde.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ================= HORARIOS ================= -->
+<section id="horarios">
+  <div class="contenedor">
+    <div class="cabecera">
+      <p class="kicker">Cuándo abrimos</p>
+      <h2>Horarios de atención</h2>
+      <p>Atendemos solo viernes, sábados y domingos. <span id="estadoHoras"></span></p>
+    </div>
+
+    <div class="horarios__grid">
+      <table class="tabla-horarios">
+        <thead>
+          <tr><th scope="col">Día</th><th scope="col">Horario</th></tr>
+        </thead>
+        <tbody>
+          <tr data-dias="1,2,3,4"><th scope="row">Lunes a jueves</th><td>Cerrado</td></tr>
+          <tr data-dias="5"><th scope="row">Viernes</th><td>20:00 a 01:00</td></tr>
+          <tr data-dias="6"><th scope="row">Sábado</th><td>12:00 a 15:00 · 20:00 a 02:00</td></tr>
+          <tr data-dias="0"><th scope="row">Domingo</th><td>12:00 a 16:00 · 20:00 a 00:00</td></tr>
+        </tbody>
+      </table>
+
+      <div class="nota-tipicas">
+        <h3>Comidas típicas del fin de semana</h3>
+        <p>Sábados y domingos desde las 12:00, hasta agotar stock:</p>
+        <ul>
+          <li>Locro y locro vegano</li>
+          <li>Mote</li>
+          <li>Jigote</li>
+          <li>Empanadas de carne, pollo, humita y verdura</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= UBICACIÓN ================= -->
+<section class="ubicacion" id="ubicacion">
+  <div class="contenedor ubicacion__grid">
+    <div>
+      <p class="kicker">Cómo llegar</p>
+      <h2>Estamos en el barrio</h2>
+      <p style="color:var(--muted);margin:0 0 1.4rem">
+        Bar MATAVIMA queda en el Barrio Luis Franco, Casa 23, en Belén.
+        Si venís caminando, preguntá por el bar del barrio: todos lo conocen.
+      </p>
+
+      <a class="btn btn--oro" href="https://www.google.com/maps/search/?api=1&query=Bar+Matavima+Barrio+Luis+Franco+Casa+23+Belen+Catamarca" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 21s-7-5.2-7-11a7 7 0 1 1 14 0c0 5.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>
+        Abrir en Google Maps
+      </a>
+
+      <div class="direccion">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 21s-7-5.2-7-11a7 7 0 1 1 14 0c0 5.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>
+        <p>
+          <strong>Barrio Luis Franco, Casa 23</strong>
+          Belén, Departamento Belén, Catamarca, Argentina
+        </p>
+      </div>
+    </div>
+
+    <div class="mapa" role="img" aria-label="Ubicación de Bar MATAVIMA en el Barrio Luis Franco, Casa 23, Belén, Catamarca">
+      <div>
+        <div class="mapa__pin" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 21s-7-5.2-7-11a7 7 0 1 1 14 0c0 5.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>
+        </div>
+        <h3>Bar MATAVIMA</h3>
+        <p>Barrio Luis Franco · Casa 23<br />Belén, Catamarca</p>
+        <a class="btn btn--linea" href="https://wa.me/5493835697717?text=Hola%20MATAVIMA%21%20Necesito%20la%20ubicaci%C3%B3n%20exacta%20del%20bar%2C%20por%20favor." target="_blank" rel="noopener">
+          Pedir ubicación por WhatsApp
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer class="pie">
+  <div class="contenedor">
+    <div class="pie__grid">
+      <div>
+        <div class="pie__marca">
+          <img src="assets/img/logo-mark.svg" alt="" width="200" height="200" />
+          <div>
+            <strong style="font-family:var(--serif);font-size:1.15rem">Bar MATAVIMA</strong>
+            <p style="font-size:.8rem">Cocina de barrio · Belén, Catamarca</p>
+          </div>
+        </div>
+        <p>Sándwiches, pizzas y comidas típicas los fines de semana.</p>
+      </div>
+
+      <div>
+        <h4>Contacto</h4>
+        <ul>
+          <li><a href="https://wa.me/5493835697717" target="_blank" rel="noopener">WhatsApp: +54 9 383 569 7717</a></li>
+          <li><a href="https://www.google.com/maps/search/?api=1&query=Bar+Matavima+Barrio+Luis+Franco+Casa+23+Belen+Catamarca" target="_blank" rel="noopener">Cómo llegar</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Horarios</h4>
+        <ul>
+          <li>Viernes: 20:00 a 01:00</li>
+          <li>Sábado: 12:00 a 15:00 · 20:00 a 02:00</li>
+          <li>Domingo: 12:00 a 16:00 · 20:00 a 00:00</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="pie__legal">
+      <span>© <span id="anio">2026</span> Bar MATAVIMA · Barrio Luis Franco, Casa 23 · Belén, Catamarca</span>
+      <a href="#inicio">Volver arriba</a>
+    </div>
+  </div>
+</footer>
+
+<a class="wa-flotante" href="https://wa.me/5493835697717" target="_blank" rel="noopener" aria-label="Reservar por WhatsApp">
+  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12.8 12.8 0 0 0-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
+</a>
+
+<script>
+  /* ============================================================
+     DATOS EDITABLES DEL NEGOCIO
+     Cambiá acá el WhatsApp y el nombre del bar.
+     El número también está en los enlaces: buscá 5493835697717.
+     ============================================================ */
+  const NEGOCIO = {
+    nombre: 'MATAVIMA',
+    whatsapp: '5493835697717',
+    telefonoVisible: '+54 9 383 569 7717',
+    direccion: 'Barrio Luis Franco, Casa 23 · Belén, Catamarca'
+  };
+
+  document.getElementById('anio').textContent = new Date().getFullYear();
+
+  /* ---------- Menú móvil ---------- */
+  const toggle = document.getElementById('navToggle');
+  const links = document.getElementById('navLinks');
+  toggle.addEventListener('click', () => {
+    const abierto = links.classList.toggle('abierto');
+    toggle.setAttribute('aria-expanded', String(abierto));
+    toggle.textContent = abierto ? '✕' : '☰';
+  });
+  links.addEventListener('click', (e) => {
+    if (e.target.tagName === 'A') {
+      links.classList.remove('abierto');
+      toggle.setAttribute('aria-expanded', 'false');
+      toggle.textContent = '☰';
+    }
+  });
+
+  /* ---------- Filtros del menú ---------- */
+  const filtros = document.querySelectorAll('.filtro');
+  const platos = document.querySelectorAll('#grillaMenu .plato');
+  filtros.forEach((btn) => {
+    btn.addEventListener('click', () => {
+      filtros.forEach((b) => b.setAttribute('aria-pressed', 'false'));
+      btn.setAttribute('aria-pressed', 'true');
+      const cat = btn.dataset.filtro;
+      platos.forEach((plato) => {
+        const ok = cat === 'todos' || plato.dataset.cat.split(' ').includes(cat);
+        plato.hidden = !ok;
+      });
+    });
+  });
+
+  /* ---------- Estado abierto / cerrado ---------- */
+  const DIA = 1440;
+  const DIAS = ['Lunes', 'Martes', 'Miércoles', 'Jueves', 'Viernes', 'Sábado', 'Domingo'];
+  const INTERVALOS = [
+    { ini: 4 * DIA + 20 * 60, fin: 4 * DIA + 25 * 60, dia: 'Viernes' }, // vie 20:00 a sáb 01:00
+    { ini: 5 * DIA + 12 * 60, fin: 5 * DIA + 15 * 60, dia: 'Sábado' },  // sáb 12:00 a 15:00
+    { ini: 5 * DIA + 20 * 60, fin: 5 * DIA + 26 * 60, dia: 'Sábado' },  // sáb 20:00 a dom 02:00
+    { ini: 6 * DIA + 12 * 60, fin: 6 * DIA + 16 * 60, dia: 'Domingo' }, // dom 12:00 a 16:00
+    { ini: 6 * DIA + 20 * 60, fin: 6 * DIA + 24 * 60, dia: 'Domingo' }  // dom 20:00 a 00:00
+  ];
+
+  const dos = (n) => String(n).padStart(2, '0');
+  const hhmm = (m) => `${dos(Math.floor(m / 60) % 24)}:${dos(m % 60)}`;
+
+  function estadoActual() {
+    const ahoraFecha = new Date();
+    const idx = (ahoraFecha.getDay() + 6) % 7; // lunes = 0 ... domingo = 6
+    const ahora = idx * DIA + ahoraFecha.getHours() * 60 + ahoraFecha.getMinutes();
+
+    const abierto = INTERVALOS.find((it) => ahora >= it.ini && ahora < it.fin);
+    if (abierto) {
+      return { abierto: true, texto: `Abierto ahora · hasta las ${hhmm(abierto.fin)}` };
+    }
+
+    let proximo = null;
+    for (const it of INTERVALOS) {
+      let inicio = it.ini;
+      while (inicio < ahora) inicio += 7 * DIA;
+      if (!proximo || inicio < proximo.inicio) proximo = { inicio, dia: it.dia, hora: hhmm(it.ini) };
+    }
+    return { abierto: false, texto: `Cerrado ahora · abrimos el ${proximo.dia.toLowerCase()} a las ${proximo.hora}` };
+  }
+
+  const estado = estadoActual();
+  const estadoHero = document.getElementById('estadoHero');
+  estadoHero.classList.add(estado.abierto ? 'estado--abierto' : 'estado--cerrado');
+  estadoHero.innerHTML = '<span class="punto" aria-hidden="true"></span>' + estado.texto;
+
+  const estadoHoras = document.getElementById('estadoHoras');
+  estadoHoras.textContent = estado.abierto
+    ? `Ahora estamos abiertos: ${estado.texto.replace('Abierto ahora · hasta las ', 'hasta las ')}.`
+    : `Ahora estamos cerrados: ${estado.texto.replace('Cerrado ahora · ', '')}.`;
+
+  // Resaltar el día de hoy en la tabla
+  const hoy = new Date().getDay();
+  document.querySelectorAll('.tabla-horarios tbody tr').forEach((fila) => {
+    const dias = fila.dataset.dias.split(',').map(Number);
+    if (dias.includes(hoy)) fila.classList.add('hoy');
+  });
+
+  /* ---------- Formulario de reserva ---------- */
+  const form = document.getElementById('formReserva');
+  const aviso = document.getElementById('aviso');
+  const rNombre = document.getElementById('rNombre');
+  const rPersonas = document.getElementById('rPersonas');
+  const rFecha = document.getElementById('rFecha');
+  const rHora = document.getElementById('rHora');
+  const rNota = document.getElementById('rNota');
+
+  // Fecha mínima: hoy
+  const hoyISO = new Date();
+  const iso = `${hoyISO.getFullYear()}-${dos(hoyISO.getMonth() + 1)}-${dos(hoyISO.getDate())}`;
+  rFecha.min = iso;
+
+  function mostrarAviso(texto, ok = false) {
+    aviso.hidden = false;
+    aviso.textContent = texto;
+    aviso.classList.toggle('aviso--ok', ok);
+  }
+  function limpiarAviso() {
+    aviso.hidden = true;
+    aviso.classList.remove('aviso--ok');
+  }
+
+  [rNombre, rFecha, rHora].forEach((campo) => {
+    campo.addEventListener('input', limpiarAviso);
+    campo.addEventListener('change', limpiarAviso);
+  });
+
+  form.addEventListener('submit', (e) => {
+    e.preventDefault();
+    limpiarAviso();
+
+    const nombre = rNombre.value.trim();
+    if (nombre.length < 2) {
+      mostrarAviso('Escribí tu nombre para que sepamos a nombre de quién va la reserva.');
+      rNombre.focus();
+      return;
+    }
+    if (!rFecha.value) {
+      mostrarAviso('Elegí el día de la reserva.');
+      rFecha.focus();
+      return;
+    }
+
+    const fecha = new Date(rFecha.value + 'T12:00:00');
+    const diaSemana = fecha.getDay();
+    if (![5, 6, 0].includes(diaSemana)) {
+      mostrarAviso('Atendemos solo viernes, sábados y domingos. Elegí uno de esos días.');
+      rFecha.focus();
+      return;
+    }
+
+    const fechaTexto = fecha.toLocaleDateString('es-AR', {
+      weekday: 'long', day: 'numeric', month: 'long'
+    });
+    const fechaLarga = fechaTexto.charAt(0).toUpperCase() + fechaTexto.slice(1);
+
+    let mensaje = 'Hola MATAVIMA! Quiero reservar una mesa.\n\n';
+    mensaje += `Nombre: ${nombre}\n`;
+    mensaje += `Personas: ${rPersonas.value}\n`;
+    mensaje += `Día: ${fechaLarga}\n`;
+    mensaje += `Horario: ${rHora.value}\n`;
+    const nota = rNota.value.trim();
+    if (nota) mensaje += `Comentario: ${nota}\n`;
+    mensaje += '\n¿Me confirman disponibilidad? Gracias!';
+
+    const url = `https://wa.me/${NEGOCIO.whatsapp}?text=${encodeURIComponent(mensaje)}`;
+    window.open(url, '_blank', 'noopener');
+
+    mostrarAviso('Listo. Se abrió WhatsApp con el mensaje armado: solo tenés que enviarlo.', true);
+  });
+</script>
+</body>
+</html>
