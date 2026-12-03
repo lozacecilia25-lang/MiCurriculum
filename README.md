@@ -58,11 +58,12 @@ Repositorio del proyecto personal de **Patricia Cecilia Loza**, con documentos y
 - **Estado automático**: cartel de abierto/cerrado según el día y la hora.
 - **Ubicación**: enlace a Google Maps y botón para pedir la ubicación por WhatsApp.
 - **Diseño propio**: logo en SVG (escudo con mate y bombilla) e ilustración del bar.
+- **Fotos reales**: portada y galería con siete fotos de comida argentina con licencia libre (Wikimedia Commons), optimizadas para web. Son ilustrativas y están acreditadas al pie; el detalle está en `bar-matavima/CREDITOS-fotos.json`.
 
 **Publicación (GitHub Pages)**: https://lozacecilia25-lang.github.io/MiCurriculum/bar-matavima/
 
 > Para activarla: en GitHub, `Settings` → `Pages` → Source: *Deploy from a branch* → Branch: `main` / carpeta `/ (root)` → `Save`.
-> La copia editable del proyecto está en `C:\IAGenerativa\Bar_MATAVIMA` (con `LEEME.txt` para cambiar precios, horarios y número).
+> La copia editable del proyecto está en `C:\IAGenerativa\Bar_MATAVIMA` (con `LEEME.txt` para cambiar precios, horarios, fotos y número).
 
 ## Historial
 
@@ -75,6 +76,7 @@ El detalle completo de cada acción está en [HISTORIAL.md](./HISTORIAL.md).
 - **2026-11-28**: Creación de `Introduccion_a_Git_y_GitHub.docx`, acceso directo en el escritorio y `.gitignore` para temporales de Word.
 - **2026-12-01**: Revisión de estado del repositorio, puesta al día de `README.md` e `HISTORIAL.md` y creación de la página `productos-regionales.html` con sus ilustraciones SVG.
 - **2026-12-01**: Creación de la página del Bar MATAVIMA (`bar-matavima/`) con logo propio, menú, horarios y reservas por WhatsApp; agregado `.nojekyll` y publicación en el repositorio.
+- **2026-12-03**: Se reemplazaron las ilustraciones por siete fotos reales de comida argentina con licencia libre (Wikimedia Commons), se agregó la galería `#fotos`, los créditos de autoría al pie y el archivo `CREDITOS-fotos.json`; se actualizó `LEEME.txt` con el paso a paso para cambiar las fotos.
 
 ## Notas
 

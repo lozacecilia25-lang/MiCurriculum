@@ -1,0 +1,114 @@
+BAR MATAVIMA — PÁGINA WEB
+=========================
+
+Archivos:
+  index.html              → la página del bar (se abre con doble clic)
+  assets/img/logo.svg     → logo completo (escudo + nombre)
+  assets/img/logo-mark.svg→ escudo solo (ícono / pestaña del navegador)
+  assets/img/hero.svg     → ilustración de respaldo de la portada
+  assets/img/foto-*.jpg   → fotos reales (portada, sándwich, pizza, locro,
+                            empanadas, ensalada y cerveza)
+  CREDITOS-fotos.json     → autor y licencia de cada foto
+
+CÓMO ABRIRLA
+------------
+Doble clic en index.html. Funciona sin internet y sin instalar nada.
+
+CÓMO VERLA EN EL CELULAR
+------------------------
+1. Conectá el celular a la misma red Wi-Fi que la computadora.
+2. En la computadora, abrí una terminal en esta carpeta y ejecutá:
+      python -m http.server 8000
+3. En el celular, entrá a:  http://IP-DE-LA-COMPUTADORA:8000
+   (la IP se ve con el comando ipconfig, por ejemplo 192.168.0.15)
+
+QUÉ TIENE LA PÁGINA
+-------------------
+- Portada con foto, logo, estado "abierto/cerrado" automático y botón de reserva.
+- Menú con filtros: Sándwiches, Pizzas, Típicas, Veggie y Bebidas.
+- Galería de fotos de los platos (sección "Fotos").
+- Reservas: el formulario arma el mensaje y abre WhatsApp.
+- Horarios con el día de hoy resaltado.
+- Ubicación con botón a Google Maps y pedido de ubicación por WhatsApp.
+- Botón flotante de WhatsApp en todas las pantallas.
+- Diseño adaptado a celular, tablet y computadora.
+
+CÓMO CAMBIAR LOS PRECIOS
+------------------------
+1. Abrí index.html con el Bloc de notas (clic derecho → Abrir con).
+2. Buscá el bloque que dice:  MENÚ: PRECIOS
+3. Cada plato se ve así:
+
+      <h3>Milanesa de carne</h3>
+      <span class="precio">$ 6.500</span>
+
+   Cambiá solo el texto entre las etiquetas <span class="precio"> y </span>.
+4. Guardá (Ctrl+S) y volvé a abrir la página.
+
+Para agregar un plato: copiá un bloque <article class="plato"> completo,
+pegalo debajo del último de su categoría y cambiá nombre, precio y descripción.
+Categorías: sandwiches, pizzas, tipicas, veggie, bebidas.
+Se pueden combinar, por ejemplo:  data-cat="pizzas veggie"
+
+CÓMO CAMBIAR EL WHATSAPP
+------------------------
+1. En index.html, presioná Ctrl+H (buscar y reemplazar).
+2. Buscá:   5493835697717
+3. Reemplazá por el número nuevo, con 54 + 9 + código de área + número,
+   todo junto y sin espacios (ej.: 5493835123456).
+4. Reemplazá también el texto visible: +54 9 383 569 7717
+5. Guardá el archivo.
+
+IMPORTANTE: el número va sin "+", sin espacios y sin guiones en los enlaces.
+
+CÓMO CAMBIAR LOS HORARIOS
+-------------------------
+1. En index.html, buscá "Horarios de atención" y editá la tabla
+   (tabla-horarios): es el texto que se muestra.
+2. Para que el cartel de "abierto/cerrado" siga funcionando, actualizá también
+   el bloque INTERVALOS dentro de <script>, al final del archivo.
+   Cada línea son los minutos desde el lunes a las 00:00.
+   Ejemplo, viernes de 20:00 a 01:00:
+      4 * 1440 + 20 * 60   (inicio)
+      4 * 1440 + 25 * 60   (fin, 25 = 1 de la mañana del día siguiente)
+3. Guardá y recargá la página.
+
+CÓMO CAMBIAR LA DIRECCIÓN
+-------------------------
+Buscá "Barrio Luis Franco" en index.html y reemplazá todas las apariciones.
+Para el mapa, buscá el enlace de Google Maps y cambiá el texto después de "query=".
+No hace falta clave de API: es un enlace de búsqueda normal.
+
+CÓMO CAMBIAR LAS FOTOS
+----------------------
+Las fotos están en assets/img/ con estos nombres:
+  foto-portada.jpg    → fondo de la portada (grande, horizontal)
+  foto-sandwich.jpg   → tarjeta "Sándwiches"
+  foto-pizza.jpg      → tarjeta "Pizzas"
+  foto-locro.jpg      → tarjeta "Locro"
+  foto-empanadas.jpg  → tarjeta "Empanadas"
+  foto-ensalada.jpg   → tarjeta "Opción veggie"
+  foto-cerveza.jpg    → tarjeta "Bebidas"
+
+Para reemplazar una foto por una propia:
+1. Guardá tu foto con el mismo nombre y en la misma carpeta
+   (por ejemplo, pisar foto-pizza.jpg con tu foto de pizza).
+2. Tiene que ser JPG o PNG. Si es PNG, cambiá la extensión en index.html:
+   buscá "foto-pizza.jpg" y poné "foto-pizza.png".
+3. Lo ideal es que la foto sea horizontal y de al menos 1200 píxeles de ancho.
+   Las tarjetas recortan solas (object-fit: cover), así que no hace falta
+   recortarla a mano.
+4. Recargá la página con Ctrl+F5.
+
+Para agregar otra foto a la galería: copiá un bloque <figure class="foto">
+completo en la sección "FOTOS" y cambiá el src, el alt y el texto del caption.
+
+NOTAS
+-----
+- Los precios y los horarios cargados son de referencia: confirmalos y editá
+  los que correspondan antes de compartir la página.
+- No se subió nada a internet. Todos los archivos son locales.
+- Las fotos son de Wikimedia Commons con licencia libre (CC BY-SA). Son
+  ilustrativas: no son fotos del local. Los créditos están al pie de la página
+  y en CREDITOS-fotos.json. Si las reemplazás por fotos propias, podés borrar
+  la línea de créditos del pie (buscá "pie__creditos" en index.html).

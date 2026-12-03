@@ -41,3 +41,10 @@ Registro cronológico de las acciones realizadas en este repositorio.
   - Verificación local: sin errores de consola, filtros con los conteos correctos (6/6/8/6/7), validación de día (solo viernes, sábado y domingo), mensaje de WhatsApp generado correctamente, sin desbordes horizontales a 390 px y menú móvil funcionando.
   - Publicación: se copió el sitio a `bar-matavima/` dentro de este repositorio, se agregó `.nojekyll` y se preparó GitHub Pages.
   - URL prevista: `https://lozacecilia25-lang.github.io/MiCurriculum/bar-matavima/` (requiere activar Pages en la configuración del repositorio).
+- **Fotos reales para el Bar MATAVIMA (2026-12-03)**: la generación de imágenes por IA seguía devolviendo `Invalid credential`, así que se buscaron fotos reales con licencia libre en Wikimedia Commons.
+  - Se evaluaron más de 100 candidatas (Commons y Openverse) midiendo nitidez, brillo y saturación; se eligieron siete fotos de comida argentina: portada (capelettis y pizza), sándwich de milanesa, pizza de muzzarella, locro, empanadas, ensalada y cerveza artesanal.
+  - Optimización: 2000 px la portada y 900 px las de galería, JPG progresivo, entre 98 y 471 KB.
+  - `bar-matavima/index.html`: portada con foto de fondo y degradado para conservar el contraste, nueva sección `#fotos` con seis tarjetas, enlace "Fotos" en el menú, imágenes con `loading="lazy"`, `width`/`height` y `alt` descriptivos, y metadatos Open Graph para compartir por WhatsApp.
+  - Créditos: bloque desplegable al pie y `CREDITOS-fotos.json` con autor, licencia y enlace (Horacio Cambeiro, CC BY-SA 3.0/4.0; Ludmiev, CC BY-SA 4.0). Las fotos son ilustrativas, no del local.
+  - `LEEME.txt` actualizado con la lista de fotos y el paso a paso para reemplazarlas por fotos propias.
+  - Verificación local: las siete fotos cargan (200 OK, dimensiones correctas), sin errores de consola, sin desbordes a 921 px ni 390 px, galería a una columna en celular y contraste correcto del texto sobre la portada.

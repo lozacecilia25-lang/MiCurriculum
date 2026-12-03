@@ -6,6 +6,12 @@
 <title>Bar MATAVIMA · Sándwiches, pizzas y comidas típicas · Belén, Catamarca</title>
 <meta name="description" content="Bar MATAVIMA, Barrio Luis Franco Casa 23, Belén, Catamarca. Sándwiches, pizzas y comidas típicas los sábados y domingos. Reservá tu mesa por WhatsApp." />
 <meta name="theme-color" content="#160f0c" />
+<meta property="og:type" content="restaurant.restaurant" />
+<meta property="og:locale" content="es_AR" />
+<meta property="og:site_name" content="Bar MATAVIMA" />
+<meta property="og:title" content="Bar MATAVIMA · Sándwiches, pizzas y comidas típicas" />
+<meta property="og:description" content="Barrio Luis Franco, Casa 23, Belén, Catamarca. Viernes, sábados y domingos. Reservá tu mesa por WhatsApp." />
+<meta property="og:image" content="https://lozacecilia25-lang.github.io/MiCurriculum/bar-matavima/assets/img/foto-portada.jpg" />
 <link rel="icon" href="assets/img/logo-mark.svg" type="image/svg+xml" />
 <style>
   :root{
@@ -91,7 +97,10 @@
   }
   .hero__bg{
     position:absolute;inset:0;z-index:-2;
-    background:url("assets/img/hero.svg") center/cover no-repeat,var(--bg-2);
+    background:
+      url("assets/img/foto-portada.jpg") center 55%/cover no-repeat,
+      url("assets/img/hero.svg") center/cover no-repeat,
+      var(--bg-2);
   }
   .hero::after{
     content:"";position:absolute;inset:0;z-index:-1;
@@ -317,6 +326,22 @@
     display:flex;flex-wrap:wrap;justify-content:space-between;gap:.6rem;
     font-size:.78rem;color:#9c8a76;
   }
+  .pie__creditos{
+    margin:.9rem 0 0;font-size:.72rem;line-height:1.6;color:#8d7c69;max-width:92ch;
+  }
+  .pie__creditos a{color:#b09a80}
+  .creditos{margin-top:.7rem;font-size:.75rem;color:#9c8a76}
+  .creditos summary{
+    cursor:pointer;font-weight:700;color:var(--muted);padding:.35rem 0;
+    list-style:none;
+  }
+  .creditos summary::-webkit-details-marker{display:none}
+  .creditos summary::before{content:"+ ";color:var(--oro)}
+  .creditos[open] summary::before{content:"– "}
+  .creditos ul{margin:.4rem 0 .4rem;padding-left:1.1rem;display:grid;gap:.25rem}
+  .creditos li{font-size:.73rem}
+  .creditos a{color:var(--oro-claro);text-decoration:none;border-bottom:1px dotted rgba(240,198,116,.4)}
+  .creditos a:hover{text-decoration:underline}
 
   /* ---------- WHATSAPP FLOTANTE ---------- */
   .wa-flotante{
@@ -334,6 +359,22 @@
     opacity:0;pointer-events:none;transition:.2s;
   }
   .wa-flotante:hover::after{opacity:1}
+
+  /* ---------- GALERÍA DE FOTOS ---------- */
+  .galeria{background:var(--bg-2);border-top:1px solid var(--line-suave);border-bottom:1px solid var(--line-suave)}
+  .galeria__grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1rem}
+  .foto{
+    position:relative;margin:0;border-radius:var(--radio);overflow:hidden;
+    border:1px solid var(--line-suave);aspect-ratio:4/3;background:#1a120e;
+  }
+  .foto img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+  .foto:hover img,.foto:focus-within img{transform:scale(1.05)}
+  .foto figcaption{
+    position:absolute;left:0;right:0;bottom:0;padding:2.4rem .95rem .9rem;
+    background:linear-gradient(transparent,rgba(12,8,6,.94));
+    font-size:.9rem;font-weight:800;color:var(--texto);
+  }
+  .foto figcaption small{display:block;font-weight:400;font-size:.76rem;color:var(--muted);margin-top:.1rem}
 
   /* ---------- RESPONSIVE ---------- */
   @media (max-width:960px){
@@ -378,6 +419,7 @@
 
     <ul class="nav__links" id="navLinks">
       <li><a href="#menu">Menú</a></li>
+      <li><a href="#fotos">Fotos</a></li>
       <li><a href="#reservas">Reservas</a></li>
       <li><a href="#horarios">Horarios</a></li>
       <li><a href="#ubicacion">Ubicación</a></li>
@@ -769,6 +811,49 @@
   </div>
 </section>
 
+<!-- ================= FOTOS ================= -->
+<section class="galeria" id="fotos">
+  <div class="contenedor">
+    <div class="cabecera">
+      <p class="kicker">La cocina, en fotos</p>
+      <h2>Lo que sale de la cocina</h2>
+      <p>Sándwiches, pizzas, locro y empanadas. Fotos ilustrativas de los platos que preparamos.</p>
+    </div>
+
+    <div class="galeria__grid">
+      <figure class="foto">
+        <img src="assets/img/foto-sandwich.jpg" alt="Sándwich de milanesa completa con lechuga y tomate en pan de campo" width="900" height="578" loading="lazy" decoding="async" />
+        <figcaption>Sándwiches<small>Milanesa completa en pan de campo</small></figcaption>
+      </figure>
+
+      <figure class="foto">
+        <img src="assets/img/foto-pizza.jpg" alt="Pizza de muzzarella al estilo argentino servida sobre tabla de madera" width="900" height="675" loading="lazy" decoding="async" />
+        <figcaption>Pizzas<small>Muzzarella al horno, para compartir</small></figcaption>
+      </figure>
+
+      <figure class="foto">
+        <img src="assets/img/foto-locro.jpg" alt="Plato de locro argentino con maíz, porotos y zapallo" width="900" height="512" loading="lazy" decoding="async" />
+        <figcaption>Locro<small>El clásico de los sábados</small></figcaption>
+      </figure>
+
+      <figure class="foto">
+        <img src="assets/img/foto-empanadas.jpg" alt="Empanadas argentinas caseras con distintos tipos de repulgue" width="900" height="675" loading="lazy" decoding="async" />
+        <figcaption>Empanadas<small>Caseras, de carne, pollo y verdura</small></figcaption>
+      </figure>
+
+      <figure class="foto">
+        <img src="assets/img/foto-ensalada.jpg" alt="Ensalada de repollo y tomate en un bol de vidrio" width="900" height="675" loading="lazy" decoding="async" />
+        <figcaption>Opción veggie<small>Ensalada de la casa y platos sin carne</small></figcaption>
+      </figure>
+
+      <figure class="foto">
+        <img src="assets/img/foto-cerveza.jpg" alt="Vaso de cerveza artesanal bien fría" width="900" height="1418" loading="lazy" decoding="async" />
+        <figcaption>Bebidas<small>Cerveza bien fría y limonada casera</small></figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
 <!-- ================= RESERVAS ================= -->
 <section class="reservas" id="reservas">
   <div class="contenedor">
@@ -980,6 +1065,26 @@
       <span>© <span id="anio">2026</span> Bar MATAVIMA · Barrio Luis Franco, Casa 23 · Belén, Catamarca</span>
       <a href="#inicio">Volver arriba</a>
     </div>
+
+    <p class="pie__creditos">
+      Fotos ilustrativas tomadas de Wikimedia Commons: Horacio Cambeiro (CC BY-SA 3.0 / 4.0) y
+      Ludmiev (CC BY-SA 4.0). No son fotos del local; los platos pueden variar.
+      <a href="#creditos">Ver créditos completos</a>
+    </p>
+
+    <details class="creditos" id="creditos">
+      <summary>Créditos de las fotos</summary>
+      <ul>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Capelettis_argentinos_cuatro_quesos_con_salsa_y_pizza_en_la_mesa.jpg" target="_blank" rel="noopener">Portada: capelettis y pizza</a> — Horacio Cambeiro, CC BY-SA 3.0.</li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:S%C3%A1ndwich_completo_de_milanesa_de_carne_vacuna_con_vegetales_frescos_en_pan_tipo_baguette.jpg" target="_blank" rel="noopener">Sándwich de milanesa</a> — Horacio Cambeiro, CC BY-SA 3.0.</li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Pizza_de_muzzarella_al_estilo_argentino_servida_sobre_tabla_de_madera.jpg" target="_blank" rel="noopener">Pizza de muzzarella</a> — Horacio Cambeiro, CC BY-SA 3.0.</li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Locro_argentino_(plato).jpg" target="_blank" rel="noopener">Locro argentino</a> — Horacio Cambeiro, CC BY-SA 4.0.</li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Empanadas_argentinas_con_diferentes_repulgues.jpg" target="_blank" rel="noopener">Empanadas argentinas</a> — Horacio Cambeiro, CC BY-SA 3.0.</li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Ensalada_de_repollo_y_tomate_en_un_bol_de_vidrio_con_cubiertos.jpg" target="_blank" rel="noopener">Ensalada de repollo y tomate</a> — Horacio Cambeiro, CC BY-SA 3.0.</li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Cerveza_artesanal.jpg" target="_blank" rel="noopener">Cerveza artesanal</a> — Ludmiev, CC BY-SA 4.0.</li>
+      </ul>
+      <p>Licencias: <a href="https://creativecommons.org/licenses/by-sa/3.0/deed.es" target="_blank" rel="noopener">CC BY-SA 3.0</a> y <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.es" target="_blank" rel="noopener">CC BY-SA 4.0</a>. Las imágenes se recortaron y redimensionaron para la web.</p>
+    </details>
   </div>
 </footer>
 
